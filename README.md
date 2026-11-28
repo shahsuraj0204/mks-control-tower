@@ -1,6 +1,24 @@
 # Celeris Automobili Industrial — Demand Forecasting & Planning Control Tower
 
-End-to-end demand cleansing, unconstrained-demand recovery, multi-horizon LightGBM forecasting (`2026-11` → `2028-05`), and interactive Planning Control Tower for **Celeris Automobili Industrial**.
+**Live Interactive Control Tower:** [https://idyllic-piroshki-3663a7.netlify.app](https://idyllic-piroshki-3663a7.netlify.app)
+
+End-to-end demand cleansing, unconstrained-demand recovery, multi-horizon LightGBM forecasting (`2026-11` → `2028-05`), and interactive 9-tab Planning Control Tower for **Celeris Automobili Industrial** (`601` SKUs · `7` Product Families · `6` Global Regions).
+
+---
+
+## Dashboard Preview
+
+### Executive Overview (Continuous History → 19-Month P10/P50/P90 Forecast)
+![Executive Overview](docs/screenshots/executive-overview.png)
+
+### Forecast & Backtest Accuracy (`32.82%` WAPE vs `39.12%` Seasonal Naive)
+![Forecast & Backtest Accuracy](docs/screenshots/forecast-accuracy.png)
+
+### Macro & What-If Simulator + Lead/Lag Stability
+![Macro & What-If Simulator](docs/screenshots/macro-what-if.png)
+
+### Lifecycle, `Replaces_SKU` Handoffs & EV Powertrain Shift
+![Lifecycle & EV Shift](docs/screenshots/lifecycle-ev-shift.png)
 
 ---
 
