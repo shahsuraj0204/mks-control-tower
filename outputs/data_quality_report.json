@@ -1,7 +1,7 @@
 {
   "raw_train_rows": 248248,
   "clean_train_rows": 244345,
-  "total_issues_resolved": 32475,
+  "total_issues_resolved": 32505,
   "issues": [
     {
       "file": "macro_indicators.csv",
@@ -32,6 +32,12 @@
       "issue_type": "Non-Standard Date Format",
       "rows_affected": 9821,
       "action": "Normalized to YYYY-MM and aligned Year/Month"
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Out-of-Range Date Corrected (Year-Typo Recovery)",
+      "rows_affected": 30,
+      "action": "Recovered future/corrupted Date (e.g., 2062-XX) from valid Year/Month within 2019-01..2026-10"
     },
     {
       "file": "train.csv",

@@ -176,10 +176,38 @@ def run_cleaning():
         "action": "Kept row with latest Load_Timestamp",
     })
 
-    # 2. Standardize Date (authoritative over Year/Month)
+    # 2. Standardize Date (authoritative over Year/Month) and enforce valid training window (2019-01 to 2026-10)
     non_std_dates = int((~df["Date"].str.match(r"^\d{4}-\d{2}$", na=False)).sum())
+    raw_year = pd.to_numeric(df["Year"], errors="coerce")
+    raw_month = pd.to_numeric(df["Month"], errors="coerce")
     df["Date"] = df["Date"].apply(parse_date_to_ym)
-    df = df[df["Date"].notna()].copy()
+
+    valid_ym_from_cols = (
+        raw_year.between(2019, 2026)
+        & raw_month.between(1, 12)
+    )
+    fallback_ym = pd.Series(
+        [
+            f"{int(y):04d}-{int(m):02d}" if ok else None
+            for y, m, ok in zip(raw_year.fillna(0), raw_month.fillna(0), valid_ym_from_cols)
+        ],
+        index=df.index,
+    )
+    out_of_range_mask = df["Date"].isna() | (df["Date"] < "2019-01") | (df["Date"] > "2026-10")
+    recoverable_mask = (
+        out_of_range_mask
+        & fallback_ym.notna()
+        & (fallback_ym >= "2019-01")
+        & (fallback_ym <= "2026-10")
+    )
+    recovered_dates_count = int(recoverable_mask.sum())
+    if recovered_dates_count > 0:
+        df.loc[recoverable_mask, "Date"] = fallback_ym.loc[recoverable_mask]
+
+    still_bad_mask = df["Date"].isna() | (df["Date"] < "2019-01") | (df["Date"] > "2026-10")
+    dropped_dates_count = int(still_bad_mask.sum())
+    df = df[~still_bad_mask].copy()
+
     df["Year"] = df["Date"].str.slice(0, 4).astype(int)
     df["Month"] = df["Date"].str.slice(5, 7).astype(int)
     dq_issues.append({
@@ -188,6 +216,20 @@ def run_cleaning():
         "rows_affected": non_std_dates,
         "action": "Normalized to YYYY-MM and aligned Year/Month",
     })
+    if recovered_dates_count > 0:
+        dq_issues.append({
+            "file": "train.csv",
+            "issue_type": "Out-of-Range Date Corrected (Year-Typo Recovery)",
+            "rows_affected": recovered_dates_count,
+            "action": "Recovered future/corrupted Date (e.g., 2062-XX) from valid Year/Month within 2019-01..2026-10",
+        })
+    if dropped_dates_count > 0:
+        dq_issues.append({
+            "file": "train.csv",
+            "issue_type": "Out-of-Range Date Dropped",
+            "rows_affected": dropped_dates_count,
+            "action": "Dropped rows outside valid training window 2019-01..2026-10",
+        })
 
     # 3. Standardize Region & Channel
     raw_reg = df["Region"].copy()
@@ -468,12 +510,43 @@ def analyze_macro_and_intermittency(df: pd.DataFrame, macro: pd.DataFrame):
             if fam not in best_lags or abs(best_corr) > abs(best_lags[fam]["correlation"]):
                 best_lags[fam] = {"indicator": col, "lag": best_lag, "correlation": round(best_corr, 3)}
 
-    (DASH_DATA_DIR / "macro_heatmap.json").write_text(json.dumps({
+    # Lag stability check: early (2019-01..2022-12) vs recent (2023-01..2026-10)
+    lag_stability = []
+    for fam, info in sorted(best_lags.items()):
+        g = merged[merged["Product_Family"] == fam].sort_values("Date").reset_index(drop=True)
+        col = info["indicator"]
+        lag = info["lag"]
+        g["shifted_ind"] = g[col].shift(lag)
+        early = g[(g["Date"] >= "2019-01") & (g["Date"] <= "2022-12")]
+        recent = g[(g["Date"] >= "2023-01") & (g["Date"] <= "2026-10")]
+        early_c = float(early["Unconstrained_Demand"].corr(early["shifted_ind"])) if len(early) > 3 else 0.0
+        recent_c = float(recent["Unconstrained_Demand"].corr(recent["shifted_ind"])) if len(recent) > 3 else 0.0
+        if pd.isna(early_c):
+            early_c = 0.0
+        if pd.isna(recent_c):
+            recent_c = 0.0
+        delta = round(recent_c - early_c, 3)
+        same_sign = (early_c * recent_c) >= 0
+        status = "Stable" if (same_sign and abs(delta) < 0.25) else "Shifted"
+        lag_stability.append({
+            "family": fam,
+            "indicator": col,
+            "lag": lag,
+            "full_corr": info["correlation"],
+            "early_corr": round(early_c, 3),
+            "recent_corr": round(recent_c, 3),
+            "delta": delta,
+            "status": status,
+        })
+
+    macro_payload = {
         "indicators": macro_cols,
         "rows": heatmap_rows,
         "best_by_family": best_lags,
+        "lag_stability": lag_stability,
         "macro_series": macro[["Date"] + macro_cols].round(2).to_dict("records"),
-    }, indent=2))
+    }
+    (DASH_DATA_DIR / "macro_heatmap.json").write_text(json.dumps(macro_payload, indent=2, allow_nan=False))
 
     return stats
 
@@ -559,11 +632,9 @@ def build_features_and_forecast(df: pd.DataFrame, test_raw: pd.DataFrame, macro:
     for c in cat_cols:
         panel[c + "_cat"] = panel[c].astype("category").cat.codes
 
-    # Helper to compute safe lags from a given cutoff_idx (for recursive or direct horizon)
-    # Using horizon-safe features: for test (1..19 months ahead), we compute direct multi-horizon lags from last known history
-    # Plus for backtest we evaluate at cutoff = 2025-03 (19-month horizon: 2025-04 -> 2026-10)
+    # Helper to compute horizon-safe seasonal, level, and intermittency stats from a given cutoff_time_idx
     def add_history_stats(frame: pd.DataFrame, cutoff_time_idx: int) -> pd.DataFrame:
-        hist = frame[frame["time_idx"] <= cutoff_time_idx].copy()
+        hist = frame[frame["time_idx"] <= cutoff_time_idx].sort_values("time_idx")
         grp = hist.groupby(["SKU_ID", "Region"])["y"]
         agg = pd.DataFrame({
             "hist_mean": grp.mean(),
@@ -573,52 +644,102 @@ def build_features_and_forecast(df: pd.DataFrame, test_raw: pd.DataFrame, macro:
             "hist_last3": grp.apply(lambda s: s.tail(3).mean()),
             "hist_last6": grp.apply(lambda s: s.tail(6).mean()),
             "hist_last12": grp.apply(lambda s: s.tail(12).mean()),
+            "hist_last24": grp.apply(lambda s: s.tail(24).mean()),
             "hist_zero_rate": grp.apply(lambda s: (s == 0).mean()),
+            "hist_last12_zero": grp.apply(lambda s: (s.tail(12) == 0).mean()),
         }).reset_index()
 
-        # Seasonal same-month average from history
-        seas = hist.groupby(["SKU_ID", "Region", "Month"])["y"].mean().rename("seas_month_mean").reset_index()
+        # Seasonal same-month anchors from history
+        sgrp = hist.groupby(["SKU_ID", "Region", "Month"])["y"]
+        seas = pd.DataFrame({
+            "seas_month_mean": sgrp.mean(),
+            "seas_month_med": sgrp.median(),
+            "seas_month_last1": sgrp.last(),
+            "seas_month_last2": sgrp.apply(lambda s: s.tail(2).mean()),
+        }).reset_index()
 
         out = frame.merge(agg, on=["SKU_ID", "Region"], how="left")
         out = out.merge(seas, on=["SKU_ID", "Region", "Month"], how="left")
-        out["seas_month_mean"] = out["seas_month_mean"].fillna(out["hist_mean"]).fillna(0)
-        out["horizon"] = (out["time_idx"] - cutoff_time_idx).clip(lower=0)
-        for c in ["hist_mean", "hist_std", "hist_med", "hist_last", "hist_last3", "hist_last6", "hist_last12", "hist_zero_rate"]:
+        for c in [
+            "hist_mean", "hist_std", "hist_med", "hist_last",
+            "hist_last3", "hist_last6", "hist_last12", "hist_last24",
+            "hist_zero_rate", "hist_last12_zero",
+        ]:
             out[c] = out[c].fillna(0)
+        for c in ["seas_month_mean", "seas_month_med", "seas_month_last1", "seas_month_last2"]:
+            out[c] = out[c].fillna(out["hist_last12"]).fillna(out["hist_mean"]).fillna(0)
+
+        out["horizon"] = (out["time_idx"] - cutoff_time_idx).clip(lower=0)
+        out["level_ratio_12_all"] = out["hist_last12"] / (out["hist_mean"] + 1.0)
+        out["level_ratio_6_12"] = out["hist_last6"] / (out["hist_last12"] + 1.0)
+        out["seas_scaled"] = out["seas_month_mean"] * out["level_ratio_12_all"].clip(0.3, 2.5)
+        out["seas_last2_scaled"] = out["seas_month_last2"] * out["level_ratio_6_12"].clip(0.5, 2.0)
         return out
 
+    def build_multi_origin_df(cutoffs: list[int], max_time_idx: int) -> pd.DataFrame:
+        hist_panel_only = panel[(panel["is_test"] == 0) & (panel["time_idx"] <= max_time_idx)]
+        parts = []
+        for c in cutoffs:
+            part = add_history_stats(hist_panel_only[hist_panel_only["time_idx"] <= min(c + 19, max_time_idx)], c)
+            parts.append(part[part["time_idx"] > c])
+        return pd.concat(parts, ignore_index=True)
+
+    # Note: raw 'Year' is excluded so tree models do not fail to extrapolate across future years
     feature_cols = [
-        "Year", "Month", "Month_sin", "Month_cos", "horizon", "Unit_Price_USD",
-        "hist_mean", "hist_std", "hist_med", "hist_last", "hist_last3", "hist_last6", "hist_last12",
-        "hist_zero_rate", "seas_month_mean",
+        "Month", "Month_sin", "Month_cos", "horizon", "Unit_Price_USD",
+        "hist_mean", "hist_std", "hist_med", "hist_last", "hist_last3", "hist_last6", "hist_last12", "hist_last24",
+        "hist_zero_rate", "hist_last12_zero",
+        "seas_month_mean", "seas_month_med", "seas_month_last1", "seas_month_last2",
+        "level_ratio_12_all", "level_ratio_6_12", "seas_scaled", "seas_last2_scaled",
     ] + [c + "_cat" for c in cat_cols] + macro_cols + [f"{c}_lag1" for c in macro_cols] + [f"{c}_lag3" for c in macro_cols]
 
     # --- 19-Month Rolling-Origin Backtest (cutoff = 2025-03 -> val = 2025-04..2026-10) ---
     val_cutoff = (2025 - 2019) * 12 + (3 - 1)  # 2025-03
     train_end = (2026 - 2019) * 12 + (10 - 1)  # 2026-10
 
-    # Build backtest training & validation sets using a 2023-08 cutoff for train-features and 2025-03 for val
-    bt_train_cutoff = (2023 - 2019) * 12 + (8 - 1)
-    bt_train_full = add_history_stats(panel[(panel["is_test"] == 0) & (panel["time_idx"] <= val_cutoff)], bt_train_cutoff)
-    bt_train_df = bt_train_full[bt_train_full["time_idx"] > bt_train_cutoff].copy()
+    bt_cutoffs = [
+        (2020 - 2019) * 12 + 5,   # 2020-06
+        (2021 - 2019) * 12 + 2,   # 2021-03
+        (2021 - 2019) * 12 + 11,  # 2021-12
+        (2022 - 2019) * 12 + 8,   # 2022-09
+        (2023 - 2019) * 12 + 5,   # 2023-06
+        (2023 - 2019) * 12 + 7,   # 2023-08
+    ]
+    bt_train_df = build_multi_origin_df(bt_cutoffs, val_cutoff)
     bt_val_full = add_history_stats(panel[(panel["is_test"] == 0) & (panel["time_idx"] <= train_end)], val_cutoff)
     bt_val_df = bt_val_full[bt_val_full["time_idx"] > val_cutoff].copy()
 
-    lgb_params = {
-        "objective": "regression",
+    base_lgb_params = {
         "learning_rate": 0.05,
         "num_leaves": 63,
-        "min_child_samples": 30,
+        "min_child_samples": 40,
         "subsample": 0.85,
         "colsample_bytree": 0.85,
-        "n_estimators": 350,
+        "n_estimators": 400,
         "random_state": 42,
         "n_jobs": -1,
         "verbose": -1,
     }
-    bt_model = lgb.LGBMRegressor(**lgb_params)
-    bt_model.fit(bt_train_df[feature_cols], bt_train_df["y"])
-    bt_val_df["pred_lgb"] = np.clip(bt_model.predict(bt_val_df[feature_cols]), 0, None)
+
+    def fit_p50_ensemble(train_frame: pd.DataFrame):
+        m_logl1 = lgb.LGBMRegressor(**{**base_lgb_params, "objective": "regression_l1"})
+        m_logl1.fit(train_frame[feature_cols], np.log1p(train_frame["y"].clip(lower=0)))
+        m_tw = lgb.LGBMRegressor(**{**base_lgb_params, "objective": "tweedie", "tweedie_variance_power": 1.3})
+        m_tw.fit(train_frame[feature_cols], train_frame["y"].clip(lower=0))
+        return m_logl1, m_tw
+
+    def predict_p50_ensemble(models, feat_frame: pd.DataFrame) -> np.ndarray:
+        m_logl1, m_tw = models
+        p_logl1 = np.expm1(m_logl1.predict(feat_frame[feature_cols]))
+        p_tw = m_tw.predict(feat_frame[feature_cols])
+        return np.clip(0.5 * np.clip(p_logl1, 0, None) + 0.5 * np.clip(p_tw, 0, None), 0, None)
+
+    bt_models = fit_p50_ensemble(bt_train_df)
+    bt_val_df["pred_lgb"] = predict_p50_ensemble(bt_models, bt_val_df)
+    bt_pre_launch = bt_val_df["Launch_Date"].notna() & (bt_val_df["Date"] < bt_val_df["Launch_Date"])
+    bt_post_eol = bt_val_df["EOL_Date"].notna() & (bt_val_df["Date"] > bt_val_df["EOL_Date"])
+    bt_val_df.loc[bt_pre_launch | bt_post_eol, "pred_lgb"] = 0.0
+
     bt_val_df["pred_naive"] = bt_val_df["seas_month_mean"]
     bt_val_df["pred_roll6"] = bt_val_df["hist_last6"]
 
@@ -656,32 +777,36 @@ def build_features_and_forecast(df: pd.DataFrame, test_raw: pd.DataFrame, macro:
             "naive_wape": round(compute_wape(g["y"].values, g["pred_naive"].values), 2),
         })
 
-    # --- Train Full Models (P50, P10, P90) on full history ---
-    full_train_all = add_history_stats(panel[(panel["is_test"] == 0) & (panel["time_idx"] <= train_end)], val_cutoff)
-    full_train_df = full_train_all[full_train_all["time_idx"] > val_cutoff].copy()
-    # Also include earlier window for more training samples
-    early_cutoff = (2021 - 2019) * 12 + (1 - 1)
-    early_train_all = add_history_stats(panel[(panel["is_test"] == 0) & (panel["time_idx"] <= val_cutoff)], early_cutoff)
-    early_train_df = early_train_all[early_train_all["time_idx"] > early_cutoff].copy()
-    fit_df = pd.concat([early_train_df, full_train_df], ignore_index=True)
+    # --- Train Full Models (P50 Ensemble, P10, P90) on multi-origin full history ---
+    full_cutoffs = [
+        (2020 - 2019) * 12 + 5,   # 2020-06
+        (2021 - 2019) * 12 + 2,   # 2021-03
+        (2021 - 2019) * 12 + 11,  # 2021-12
+        (2022 - 2019) * 12 + 8,   # 2022-09
+        (2023 - 2019) * 12 + 5,   # 2023-06
+        (2024 - 2019) * 12 + 2,   # 2024-03
+        (2024 - 2019) * 12 + 8,   # 2024-09
+        val_cutoff,               # 2025-03
+    ]
+    fit_df = build_multi_origin_df(full_cutoffs, train_end)
 
-    model_p50 = lgb.LGBMRegressor(**lgb_params)
-    model_p50.fit(fit_df[feature_cols], fit_df["y"])
+    models_p50 = fit_p50_ensemble(fit_df)
 
-    model_p10 = lgb.LGBMRegressor(**{**lgb_params, "objective": "quantile", "alpha": 0.10})
-    model_p10.fit(fit_df[feature_cols], fit_df["y"])
+    model_p10 = lgb.LGBMRegressor(**{**base_lgb_params, "objective": "quantile", "alpha": 0.10})
+    model_p10.fit(fit_df[feature_cols], fit_df["y"].clip(lower=0))
 
-    model_p90 = lgb.LGBMRegressor(**{**lgb_params, "objective": "quantile", "alpha": 0.90})
-    model_p90.fit(fit_df[feature_cols], fit_df["y"])
+    model_p90 = lgb.LGBMRegressor(**{**base_lgb_params, "objective": "quantile", "alpha": 0.90})
+    model_p90.fit(fit_df[feature_cols], fit_df["y"].clip(lower=0))
 
-    # Feature importance for explainability
-    fi = pd.DataFrame({"feature": feature_cols, "importance": model_p50.feature_importances_}).sort_values("importance", ascending=False).head(15)
+    # Feature importance for explainability (averaged across Log1p-L1 & Tweedie P50 models)
+    avg_imp = (models_p50[0].feature_importances_ + models_p50[1].feature_importances_) // 2
+    fi = pd.DataFrame({"feature": feature_cols, "importance": avg_imp}).sort_values("importance", ascending=False).head(15)
     backtest_summary["feature_importance"] = fi.to_dict("records")
 
     # Predict test (2026-11 -> 2028-05)
     test_feat = add_history_stats(panel, train_end)
     test_pred_df = test_feat[test_feat["is_test"] == 1].copy()
-    test_pred_df["p50"] = np.clip(model_p50.predict(test_pred_df[feature_cols]), 0, None)
+    test_pred_df["p50"] = predict_p50_ensemble(models_p50, test_pred_df)
     test_pred_df["p10"] = np.clip(model_p10.predict(test_pred_df[feature_cols]), 0, None)
     test_pred_df["p90"] = np.clip(model_p90.predict(test_pred_df[feature_cols]), 0, None)
 
@@ -798,7 +923,48 @@ def export_dashboard_json(df: pd.DataFrame, train_agg: pd.DataFrame, test_pred: 
         ((sku_summary["fc_p90"] - sku_summary["fc_p10"]) / sku_summary["fc_units"]).round(2),
         0.0,
     )
+    cust_src = pd.concat(
+        [df[["SKU_ID", "Region", "Customer_Name"]], test_pred[["SKU_ID", "Region", "Customer_Name"]]],
+        ignore_index=True,
+    )
+    cust_map = (
+        cust_src.dropna(subset=["Customer_Name"])
+        .groupby(["SKU_ID", "Region"])["Customer_Name"]
+        .apply(lambda s: sorted(s.astype(str).unique().tolist()))
+        .to_dict()
+    )
+    sku_summary["customers"] = [
+        cust_map.get((s, r), []) for s, r in zip(sku_summary["SKU_ID"], sku_summary["Region"])
+    ]
     sku_summary.to_json(DASH_DATA_DIR / "sku_summary.json", orient="records")
+
+    # Add Powertrain_Application monthly trend (historical + forecast) to macro_heatmap.json
+    pt_hist = df.groupby(["Date", "Powertrain_Application"])["Unconstrained_Demand"].sum().reset_index()
+    pt_hist["is_forecast"] = False
+    pt_hist = pt_hist.rename(columns={"Unconstrained_Demand": "units"})
+
+    pt_fc = test_pred.groupby(["Date", "Powertrain_Application"])["Units_Sold_Forecast"].sum().reset_index()
+    pt_fc["is_forecast"] = True
+    pt_fc = pt_fc.rename(columns={"Units_Sold_Forecast": "units"})
+
+    pt_all = pd.concat([pt_hist, pt_fc], ignore_index=True)
+    pt_piv = (
+        pt_all.pivot_table(index=["Date", "is_forecast"], columns="Powertrain_Application", values="units", aggfunc="sum", fill_value=0)
+        .reset_index()
+        .sort_values("Date")
+    )
+    for col in ["ICE", "EV", "Universal"]:
+        if col not in pt_piv.columns:
+            pt_piv[col] = 0
+        pt_piv[col] = pt_piv[col].round(0).astype(int)
+    pt_piv["total"] = pt_piv["ICE"] + pt_piv["EV"] + pt_piv["Universal"]
+    pt_piv["ev_share_pct"] = np.where(pt_piv["total"] > 0, (pt_piv["EV"] / pt_piv["total"] * 100.0).round(2), 0.0)
+    powertrain_trend = pt_piv[["Date", "is_forecast", "ICE", "EV", "Universal", "total", "ev_share_pct"]].to_dict("records")
+
+    macro_path = DASH_DATA_DIR / "macro_heatmap.json"
+    macro_payload = json.loads(macro_path.read_text(encoding="utf-8"))
+    macro_payload["powertrain_trend"] = powertrain_trend
+    macro_path.write_text(json.dumps(macro_payload, indent=2, allow_nan=False))
 
     # Stockout summary
     st = stockouts.copy()

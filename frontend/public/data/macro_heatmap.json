@@ -13,26 +13,26 @@
     {
       "family": "Brake & Safety Systems",
       "indicator": "ISM_Manufacturing_PMI",
-      "best_lag": 0,
-      "correlation": 0.166
+      "best_lag": 1,
+      "correlation": 0.173
     },
     {
       "family": "Brake & Safety Systems",
       "indicator": "Auto_Production_YoY_Pct",
-      "best_lag": 0,
-      "correlation": 0.601
+      "best_lag": 1,
+      "correlation": 0.619
     },
     {
       "family": "Brake & Safety Systems",
       "indicator": "Vehicle_Inventory_Days",
-      "best_lag": 0,
-      "correlation": -0.21
+      "best_lag": 3,
+      "correlation": -0.247
     },
     {
       "family": "Brake & Safety Systems",
       "indicator": "Raw_Material_Cost_Index",
       "best_lag": 0,
-      "correlation": 0.167
+      "correlation": 0.166
     },
     {
       "family": "Brake & Safety Systems",
@@ -44,7 +44,7 @@
       "family": "Brake & Safety Systems",
       "indicator": "Industrial_Util_Rate_Pct",
       "best_lag": 0,
-      "correlation": 0.464
+      "correlation": 0.465
     },
     {
       "family": "Brake & Safety Systems",
@@ -56,19 +56,19 @@
       "family": "Brake & Safety Systems",
       "indicator": "EV_Adoption_Index",
       "best_lag": 0,
-      "correlation": 0.691
+      "correlation": 0.692
     },
     {
       "family": "Chassis & Structural",
       "indicator": "ISM_Manufacturing_PMI",
       "best_lag": 6,
-      "correlation": -0.076
+      "correlation": -0.183
     },
     {
       "family": "Chassis & Structural",
       "indicator": "Auto_Production_YoY_Pct",
-      "best_lag": 0,
-      "correlation": 0.608
+      "best_lag": 1,
+      "correlation": 0.642
     },
     {
       "family": "Chassis & Structural",
@@ -80,13 +80,13 @@
       "family": "Chassis & Structural",
       "indicator": "Raw_Material_Cost_Index",
       "best_lag": 6,
-      "correlation": -0.036
+      "correlation": -0.116
     },
     {
       "family": "Chassis & Structural",
       "indicator": "New_Vehicle_Orders_Index",
-      "best_lag": 0,
-      "correlation": 0.486
+      "best_lag": 1,
+      "correlation": 0.487
     },
     {
       "family": "Chassis & Structural",
@@ -98,55 +98,55 @@
       "family": "Chassis & Structural",
       "indicator": "Fuel_Price_Index",
       "best_lag": 6,
-      "correlation": 0.194
+      "correlation": 0.149
     },
     {
       "family": "Chassis & Structural",
       "indicator": "EV_Adoption_Index",
-      "best_lag": 0,
-      "correlation": 0.683
+      "best_lag": 5,
+      "correlation": 0.693
     },
     {
       "family": "Electrical Assemblies",
       "indicator": "ISM_Manufacturing_PMI",
       "best_lag": 2,
-      "correlation": 0.175
+      "correlation": 0.192
     },
     {
       "family": "Electrical Assemblies",
       "indicator": "Auto_Production_YoY_Pct",
-      "best_lag": 0,
-      "correlation": 0.508
+      "best_lag": 1,
+      "correlation": 0.537
     },
     {
       "family": "Electrical Assemblies",
       "indicator": "Vehicle_Inventory_Days",
-      "best_lag": 0,
-      "correlation": -0.131
+      "best_lag": 3,
+      "correlation": -0.14
     },
     {
       "family": "Electrical Assemblies",
       "indicator": "Raw_Material_Cost_Index",
-      "best_lag": 2,
-      "correlation": 0.184
+      "best_lag": 1,
+      "correlation": 0.168
     },
     {
       "family": "Electrical Assemblies",
       "indicator": "New_Vehicle_Orders_Index",
       "best_lag": 1,
-      "correlation": 0.544
+      "correlation": 0.577
     },
     {
       "family": "Electrical Assemblies",
       "indicator": "Industrial_Util_Rate_Pct",
       "best_lag": 0,
-      "correlation": 0.599
+      "correlation": 0.6
     },
     {
       "family": "Electrical Assemblies",
       "indicator": "Fuel_Price_Index",
-      "best_lag": 5,
-      "correlation": 0.254
+      "best_lag": 4,
+      "correlation": 0.245
     },
     {
       "family": "Electrical Assemblies",
@@ -157,80 +157,80 @@
     {
       "family": "Hydraulic Systems",
       "indicator": "ISM_Manufacturing_PMI",
-      "best_lag": 0,
-      "correlation": 0.432
+      "best_lag": 2,
+      "correlation": 0.48
     },
     {
       "family": "Hydraulic Systems",
       "indicator": "Auto_Production_YoY_Pct",
-      "best_lag": 0,
-      "correlation": 0.448
+      "best_lag": 1,
+      "correlation": 0.453
     },
     {
       "family": "Hydraulic Systems",
       "indicator": "Vehicle_Inventory_Days",
-      "best_lag": 0,
-      "correlation": -0.41
+      "best_lag": 3,
+      "correlation": -0.451
     },
     {
       "family": "Hydraulic Systems",
       "indicator": "Raw_Material_Cost_Index",
       "best_lag": 1,
-      "correlation": 0.432
+      "correlation": 0.442
     },
     {
       "family": "Hydraulic Systems",
       "indicator": "New_Vehicle_Orders_Index",
-      "best_lag": 0,
-      "correlation": 0.671
+      "best_lag": 1,
+      "correlation": 0.7
     },
     {
       "family": "Hydraulic Systems",
       "indicator": "Industrial_Util_Rate_Pct",
       "best_lag": 0,
-      "correlation": 0.623
+      "correlation": 0.624
     },
     {
       "family": "Hydraulic Systems",
       "indicator": "Fuel_Price_Index",
       "best_lag": 0,
-      "correlation": 0.478
+      "correlation": 0.477
     },
     {
       "family": "Hydraulic Systems",
       "indicator": "EV_Adoption_Index",
       "best_lag": 0,
-      "correlation": 0.494
+      "correlation": 0.495
     },
     {
       "family": "Powertrain Components",
       "indicator": "ISM_Manufacturing_PMI",
-      "best_lag": 6,
-      "correlation": 0.227
+      "best_lag": 4,
+      "correlation": 0.304
     },
     {
       "family": "Powertrain Components",
       "indicator": "Auto_Production_YoY_Pct",
-      "best_lag": 1,
-      "correlation": 0.486
+      "best_lag": 3,
+      "correlation": 0.61
     },
     {
       "family": "Powertrain Components",
       "indicator": "Vehicle_Inventory_Days",
       "best_lag": 6,
-      "correlation": -0.217
+      "correlation": -0.342
     },
     {
       "family": "Powertrain Components",
       "indicator": "Raw_Material_Cost_Index",
-      "best_lag": 1,
-      "correlation": 0.293
+      "best_lag": 6,
+      "correlation": 0.301
     },
     {
       "family": "Powertrain Components",
       "indicator": "New_Vehicle_Orders_Index",
-      "best_lag": 0,
-      "correlation": 0.558
+      "best_lag": 3,
+      "correlation": 0.647
     },
     {
       "family": "Powertrain Components",
@@ -247,38 +247,38 @@
     {
       "family": "Powertrain Components",
       "indicator": "EV_Adoption_Index",
-      "best_lag": 0,
-      "correlation": 0.497
+      "best_lag": 5,
+      "correlation": 0.506
     },
     {
       "family": "Precision Machined Parts",
       "indicator": "ISM_Manufacturing_PMI",
-      "best_lag": 1,
-      "correlation": 0.251
+      "best_lag": 2,
+      "correlation": 0.307
     },
     {
       "family": "Precision Machined Parts",
       "indicator": "Auto_Production_YoY_Pct",
-      "best_lag": 0,
-      "correlation": 0.55
+      "best_lag": 1,
+      "correlation": 0.595
     },
     {
       "family": "Precision Machined Parts",
       "indicator": "Vehicle_Inventory_Days",
       "best_lag": 4,
-      "correlation": -0.236
+      "correlation": -0.326
     },
     {
       "family": "Precision Machined Parts",
       "indicator": "Raw_Material_Cost_Index",
-      "best_lag": 3,
-      "correlation": 0.253
+      "best_lag": 6,
+      "correlation": 0.289
     },
     {
       "family": "Precision Machined Parts",
       "indicator": "New_Vehicle_Orders_Index",
-      "best_lag": 0,
-      "correlation": 0.623
+      "best_lag": 1,
+      "correlation": 0.672
     },
     {
       "family": "Precision Machined Parts",
@@ -295,26 +295,26 @@
     {
       "family": "Precision Machined Parts",
       "indicator": "EV_Adoption_Index",
-      "best_lag": 0,
-      "correlation": 0.593
+      "best_lag": 6,
+      "correlation": 0.617
     },
     {
       "family": "Thermal Management",
       "indicator": "ISM_Manufacturing_PMI",
-      "best_lag": 0,
-      "correlation": 0.341
+      "best_lag": 1,
+      "correlation": 0.362
     },
     {
       "family": "Thermal Management",
       "indicator": "Auto_Production_YoY_Pct",
-      "best_lag": 0,
-      "correlation": 0.591
+      "best_lag": 1,
+      "correlation": 0.644
     },
     {
       "family": "Thermal Management",
       "indicator": "Vehicle_Inventory_Days",
-      "best_lag": 0,
-      "correlation": -0.094
+      "best_lag": 3,
+      "correlation": -0.133
     },
     {
       "family": "Thermal Management",
@@ -326,7 +326,7 @@
       "family": "Thermal Management",
       "indicator": "New_Vehicle_Orders_Index",
       "best_lag": 0,
-      "correlation": 0.567
+      "correlation": 0.568
     },
     {
       "family": "Thermal Management",
@@ -343,20 +343,20 @@
     {
       "family": "Thermal Management",
       "indicator": "EV_Adoption_Index",
-      "best_lag": 0,
-      "correlation": 0.349
+      "best_lag": 6,
+      "correlation": 0.39
     }
   ],
   "best_by_family": {
     "Brake & Safety Systems": {
       "indicator": "EV_Adoption_Index",
       "lag": 0,
-      "correlation": 0.691
+      "correlation": 0.692
     },
     "Chassis & Structural": {
       "indicator": "EV_Adoption_Index",
-      "lag": 0,
-      "correlation": 0.683
+      "lag": 5,
+      "correlation": 0.693
     },
     "Electrical Assemblies": {
       "indicator": "EV_Adoption_Index",
@@ -365,8 +365,8 @@
     },
     "Hydraulic Systems": {
       "indicator": "New_Vehicle_Orders_Index",
-      "lag": 0,
-      "correlation": 0.671
+      "lag": 1,
+      "correlation": 0.7
     },
     "Powertrain Components": {
       "indicator": "Industrial_Util_Rate_Pct",
@@ -380,10 +380,82 @@
     },
     "Thermal Management": {
       "indicator": "Auto_Production_YoY_Pct",
-      "lag": 0,
-      "correlation": 0.591
+      "lag": 1,
+      "correlation": 0.644
     }
   },
+  "lag_stability": [
+    {
+      "family": "Brake & Safety Systems",
+      "indicator": "EV_Adoption_Index",
+      "lag": 0,
+      "full_corr": 0.692,
+      "early_corr": 0.485,
+      "recent_corr": 0.358,
+      "delta": -0.128,
+      "status": "Stable"
+    },
+    {
+      "family": "Chassis & Structural",
+      "indicator": "EV_Adoption_Index",
+      "lag": 5,
+      "full_corr": 0.693,
+      "early_corr": 0.181,
+      "recent_corr": 0.347,
+      "delta": 0.165,
+      "status": "Stable"
+    },
+    {
+      "family": "Electrical Assemblies",
+      "indicator": "EV_Adoption_Index",
+      "lag": 0,
+      "full_corr": 0.744,
+      "early_corr": 0.563,
+      "recent_corr": 0.63,
+      "delta": 0.067,
+      "status": "Stable"
+    },
+    {
+      "family": "Hydraulic Systems",
+      "indicator": "New_Vehicle_Orders_Index",
+      "lag": 1,
+      "full_corr": 0.7,
+      "early_corr": 0.752,
+      "recent_corr": 0.523,
+      "delta": -0.229,
+      "status": "Stable"
+    },
+    {
+      "family": "Powertrain Components",
+      "indicator": "Industrial_Util_Rate_Pct",
+      "lag": 0,
+      "full_corr": 0.724,
+      "early_corr": 0.786,
+      "recent_corr": 0.36,
+      "delta": -0.427,
+      "status": "Shifted"
+    },
+    {
+      "family": "Precision Machined Parts",
+      "indicator": "Industrial_Util_Rate_Pct",
+      "lag": 0,
+      "full_corr": 0.75,
+      "early_corr": 0.793,
+      "recent_corr": 0.477,
+      "delta": -0.316,
+      "status": "Shifted"
+    },
+    {
+      "family": "Thermal Management",
+      "indicator": "Auto_Production_YoY_Pct",
+      "lag": 1,
+      "full_corr": 0.644,
+      "early_corr": 0.759,
+      "recent_corr": -0.277,
+      "delta": -1.036,
+      "status": "Shifted"
+    }
+  ],
   "macro_series": [
     {
       "Date": "2019-01",
@@ -1638,6 +1710,1025 @@
       "Industrial_Util_Rate_Pct": 78.4,
       "Fuel_Price_Index": 96.0,
       "EV_Adoption_Index": 91.9
+    }
+  ],
+  "powertrain_trend": [
+    {
+      "Date": "2019-01",
+      "is_forecast": false,
+      "ICE": 22942,
+      "EV": 0,
+      "Universal": 70916,
+      "total": 93858,
+      "ev_share_pct": 0.0
+    },
+    {
+      "Date": "2019-02",
+      "is_forecast": false,
+      "ICE": 25164,
+      "EV": 0,
+      "Universal": 78877,
+      "total": 104041,
+      "ev_share_pct": 0.0
+    },
+    {
+      "Date": "2019-03",
+      "is_forecast": false,
+      "ICE": 31383,
+      "EV": 0,
+      "Universal": 93501,
+      "total": 124884,
+      "ev_share_pct": 0.0
+    },
+    {
+      "Date": "2019-04",
+      "is_forecast": false,
+      "ICE": 28629,
+      "EV": 0,
+      "Universal": 90572,
+      "total": 119201,
+      "ev_share_pct": 0.0
+    },
+    {
+      "Date": "2019-05",
+      "is_forecast": false,
+      "ICE": 31126,
+      "EV": 0,
+      "Universal": 92029,
+      "total": 123155,
+      "ev_share_pct": 0.0
+    },
+    {
+      "Date": "2019-06",
+      "is_forecast": false,
+      "ICE": 26679,
+      "EV": 0,
+      "Universal": 85986,
+      "total": 112665,
+      "ev_share_pct": 0.0
+    },
+    {
+      "Date": "2019-07",
+      "is_forecast": false,
+      "ICE": 26120,
+      "EV": 0,
+      "Universal": 92515,
+      "total": 118635,
+      "ev_share_pct": 0.0
+    },
+    {
+      "Date": "2019-08",
+      "is_forecast": false,
+      "ICE": 23881,
+      "EV": 0,
+      "Universal": 81509,
+      "total": 105390,
+      "ev_share_pct": 0.0
+    },
+    {
+      "Date": "2019-09",
+      "is_forecast": false,
+      "ICE": 26904,
+      "EV": 0,
+      "Universal": 89127,
+      "total": 116031,
+      "ev_share_pct": 0.0
+    },
+    {
+      "Date": "2019-10",
+      "is_forecast": false,
+      "ICE": 26259,
+      "EV": 8,
+      "Universal": 87721,
+      "total": 113988,
+      "ev_share_pct": 0.01
+    },
+    {
+      "Date": "2019-11",
+      "is_forecast": false,
+      "ICE": 25801,
+      "EV": 16,
+      "Universal": 80631,
+      "total": 106448,
+      "ev_share_pct": 0.02
+    },
+    {
+      "Date": "2019-12",
+      "is_forecast": false,
+      "ICE": 22944,
+      "EV": 17,
+      "Universal": 76860,
+      "total": 99821,
+      "ev_share_pct": 0.02
+    },
+    {
+      "Date": "2020-01",
+      "is_forecast": false,
+      "ICE": 22560,
+      "EV": 34,
+      "Universal": 77090,
+      "total": 99684,
+      "ev_share_pct": 0.03
+    },
+    {
+      "Date": "2020-02",
+      "is_forecast": false,
+      "ICE": 21785,
+      "EV": 54,
+      "Universal": 68867,
+      "total": 90706,
+      "ev_share_pct": 0.06
+    },
+    {
+      "Date": "2020-03",
+      "is_forecast": false,
+      "ICE": 23756,
+      "EV": 83,
+      "Universal": 76334,
+      "total": 100173,
+      "ev_share_pct": 0.08
+    },
+    {
+      "Date": "2020-04",
+      "is_forecast": false,
+      "ICE": 10447,
+      "EV": 43,
+      "Universal": 40554,
+      "total": 51044,
+      "ev_share_pct": 0.08
+    },
+    {
+      "Date": "2020-05",
+      "is_forecast": false,
+      "ICE": 13114,
+      "EV": 89,
+      "Universal": 39814,
+      "total": 53017,
+      "ev_share_pct": 0.17
+    },
+    {
+      "Date": "2020-06",
+      "is_forecast": false,
+      "ICE": 14149,
+      "EV": 118,
+      "Universal": 49175,
+      "total": 63442,
+      "ev_share_pct": 0.19
+    },
+    {
+      "Date": "2020-07",
+      "is_forecast": false,
+      "ICE": 15675,
+      "EV": 164,
+      "Universal": 59672,
+      "total": 75511,
+      "ev_share_pct": 0.22
+    },
+    {
+      "Date": "2020-08",
+      "is_forecast": false,
+      "ICE": 15971,
+      "EV": 375,
+      "Universal": 61558,
+      "total": 77904,
+      "ev_share_pct": 0.48
+    },
+    {
+      "Date": "2020-09",
+      "is_forecast": false,
+      "ICE": 21762,
+      "EV": 399,
+      "Universal": 84920,
+      "total": 107081,
+      "ev_share_pct": 0.37
+    },
+    {
+      "Date": "2020-10",
+      "is_forecast": false,
+      "ICE": 23614,
+      "EV": 638,
+      "Universal": 90634,
+      "total": 114886,
+      "ev_share_pct": 0.56
+    },
+    {
+      "Date": "2020-11",
+      "is_forecast": false,
+      "ICE": 25317,
+      "EV": 760,
+      "Universal": 91901,
+      "total": 117978,
+      "ev_share_pct": 0.64
+    },
+    {
+      "Date": "2020-12",
+      "is_forecast": false,
+      "ICE": 23597,
+      "EV": 775,
+      "Universal": 102421,
+      "total": 126793,
+      "ev_share_pct": 0.61
+    },
+    {
+      "Date": "2021-01",
+      "is_forecast": false,
+      "ICE": 26758,
+      "EV": 1021,
+      "Universal": 97492,
+      "total": 125271,
+      "ev_share_pct": 0.82
+    },
+    {
+      "Date": "2021-02",
+      "is_forecast": false,
+      "ICE": 24849,
+      "EV": 1271,
+      "Universal": 93759,
+      "total": 119879,
+      "ev_share_pct": 1.06
+    },
+    {
+      "Date": "2021-03",
+      "is_forecast": false,
+      "ICE": 31606,
+      "EV": 1764,
+      "Universal": 115566,
+      "total": 148936,
+      "ev_share_pct": 1.18
+    },
+    {
+      "Date": "2021-04",
+      "is_forecast": false,
+      "ICE": 29170,
+      "EV": 1814,
+      "Universal": 121081,
+      "total": 152065,
+      "ev_share_pct": 1.19
+    },
+    {
+      "Date": "2021-05",
+      "is_forecast": false,
+      "ICE": 32603,
+      "EV": 2250,
+      "Universal": 123745,
+      "total": 158598,
+      "ev_share_pct": 1.42
+    },
+    {
+      "Date": "2021-06",
+      "is_forecast": false,
+      "ICE": 27904,
+      "EV": 2939,
+      "Universal": 110623,
+      "total": 141466,
+      "ev_share_pct": 2.08
+    },
+    {
+      "Date": "2021-07",
+      "is_forecast": false,
+      "ICE": 29756,
+      "EV": 2243,
+      "Universal": 110576,
+      "total": 142575,
+      "ev_share_pct": 1.57
+    },
+    {
+      "Date": "2021-08",
+      "is_forecast": false,
+      "ICE": 24663,
+      "EV": 2050,
+      "Universal": 102128,
+      "total": 128841,
+      "ev_share_pct": 1.59
+    },
+    {
+      "Date": "2021-09",
+      "is_forecast": false,
+      "ICE": 24532,
+      "EV": 2196,
+      "Universal": 103275,
+      "total": 130003,
+      "ev_share_pct": 1.69
+    },
+    {
+      "Date": "2021-10",
+      "is_forecast": false,
+      "ICE": 22931,
+      "EV": 2276,
+      "Universal": 94584,
+      "total": 119791,
+      "ev_share_pct": 1.9
+    },
+    {
+      "Date": "2021-11",
+      "is_forecast": false,
+      "ICE": 22140,
+      "EV": 2327,
+      "Universal": 87106,
+      "total": 111573,
+      "ev_share_pct": 2.09
+    },
+    {
+      "Date": "2021-12",
+      "is_forecast": false,
+      "ICE": 21263,
+      "EV": 1950,
+      "Universal": 85897,
+      "total": 109110,
+      "ev_share_pct": 1.79
+    },
+    {
+      "Date": "2022-01",
+      "is_forecast": false,
+      "ICE": 21201,
+      "EV": 2257,
+      "Universal": 87619,
+      "total": 111077,
+      "ev_share_pct": 2.03
+    },
+    {
+      "Date": "2022-02",
+      "is_forecast": false,
+      "ICE": 20845,
+      "EV": 2602,
+      "Universal": 86025,
+      "total": 109472,
+      "ev_share_pct": 2.38
+    },
+    {
+      "Date": "2022-03",
+      "is_forecast": false,
+      "ICE": 24016,
+      "EV": 2829,
+      "Universal": 97796,
+      "total": 124641,
+      "ev_share_pct": 2.27
+    },
+    {
+      "Date": "2022-04",
+      "is_forecast": false,
+      "ICE": 22508,
+      "EV": 3204,
+      "Universal": 100183,
+      "total": 125895,
+      "ev_share_pct": 2.54
+    },
+    {
+      "Date": "2022-05",
+      "is_forecast": false,
+      "ICE": 24557,
+      "EV": 3340,
+      "Universal": 98238,
+      "total": 126135,
+      "ev_share_pct": 2.65
+    },
+    {
+      "Date": "2022-06",
+      "is_forecast": false,
+      "ICE": 21133,
+      "EV": 3116,
+      "Universal": 105493,
+      "total": 129742,
+      "ev_share_pct": 2.4
+    },
+    {
+      "Date": "2022-07",
+      "is_forecast": false,
+      "ICE": 21248,
+      "EV": 3573,
+      "Universal": 95255,
+      "total": 120076,
+      "ev_share_pct": 2.98
+    },
+    {
+      "Date": "2022-08",
+      "is_forecast": false,
+      "ICE": 20607,
+      "EV": 3614,
+      "Universal": 85626,
+      "total": 109847,
+      "ev_share_pct": 3.29
+    },
+    {
+      "Date": "2022-09",
+      "is_forecast": false,
+      "ICE": 23938,
+      "EV": 4174,
+      "Universal": 106553,
+      "total": 134665,
+      "ev_share_pct": 3.1
+    },
+    {
+      "Date": "2022-10",
+      "is_forecast": false,
+      "ICE": 23011,
+      "EV": 5097,
+      "Universal": 102605,
+      "total": 130713,
+      "ev_share_pct": 3.9
+    },
+    {
+      "Date": "2022-11",
+      "is_forecast": false,
+      "ICE": 23394,
+      "EV": 5131,
+      "Universal": 106018,
+      "total": 134543,
+      "ev_share_pct": 3.81
+    },
+    {
+      "Date": "2022-12",
+      "is_forecast": false,
+      "ICE": 23693,
+      "EV": 5993,
+      "Universal": 112298,
+      "total": 141984,
+      "ev_share_pct": 4.22
+    },
+    {
+      "Date": "2023-01",
+      "is_forecast": false,
+      "ICE": 16866,
+      "EV": 5559,
+      "Universal": 84790,
+      "total": 107215,
+      "ev_share_pct": 5.18
+    },
+    {
+      "Date": "2023-02",
+      "is_forecast": false,
+      "ICE": 17983,
+      "EV": 5818,
+      "Universal": 98927,
+      "total": 122728,
+      "ev_share_pct": 4.74
+    },
+    {
+      "Date": "2023-03",
+      "is_forecast": false,
+      "ICE": 21018,
+      "EV": 6318,
+      "Universal": 102960,
+      "total": 130296,
+      "ev_share_pct": 4.85
+    },
+    {
+      "Date": "2023-04",
+      "is_forecast": false,
+      "ICE": 20306,
+      "EV": 6234,
+      "Universal": 100067,
+      "total": 126607,
+      "ev_share_pct": 4.92
+    },
+    {
+      "Date": "2023-05",
+      "is_forecast": false,
+      "ICE": 22006,
+      "EV": 6861,
+      "Universal": 110714,
+      "total": 139581,
+      "ev_share_pct": 4.92
+    },
+    {
+      "Date": "2023-06",
+      "is_forecast": false,
+      "ICE": 20369,
+      "EV": 7384,
+      "Universal": 100659,
+      "total": 128412,
+      "ev_share_pct": 5.75
+    },
+    {
+      "Date": "2023-07",
+      "is_forecast": false,
+      "ICE": 20377,
+      "EV": 8203,
+      "Universal": 103919,
+      "total": 132499,
+      "ev_share_pct": 6.19
+    },
+    {
+      "Date": "2023-08",
+      "is_forecast": false,
+      "ICE": 18425,
+      "EV": 7555,
+      "Universal": 92913,
+      "total": 118893,
+      "ev_share_pct": 6.35
+    },
+    {
+      "Date": "2023-09",
+      "is_forecast": false,
+      "ICE": 20366,
+      "EV": 8346,
+      "Universal": 106824,
+      "total": 135536,
+      "ev_share_pct": 6.16
+    },
+    {
+      "Date": "2023-10",
+      "is_forecast": false,
+      "ICE": 20221,
+      "EV": 9936,
+      "Universal": 105644,
+      "total": 135801,
+      "ev_share_pct": 7.32
+    },
+    {
+      "Date": "2023-11",
+      "is_forecast": false,
+      "ICE": 19741,
+      "EV": 9011,
+      "Universal": 104170,
+      "total": 132922,
+      "ev_share_pct": 6.78
+    },
+    {
+      "Date": "2023-12",
+      "is_forecast": false,
+      "ICE": 17519,
+      "EV": 9365,
+      "Universal": 91888,
+      "total": 118772,
+      "ev_share_pct": 7.88
+    },
+    {
+      "Date": "2024-01",
+      "is_forecast": false,
+      "ICE": 17056,
+      "EV": 9104,
+      "Universal": 103145,
+      "total": 129305,
+      "ev_share_pct": 7.04
+    },
+    {
+      "Date": "2024-02",
+      "is_forecast": false,
+      "ICE": 17529,
+      "EV": 10090,
+      "Universal": 92611,
+      "total": 120230,
+      "ev_share_pct": 8.39
+    },
+    {
+      "Date": "2024-03",
+      "is_forecast": false,
+      "ICE": 21526,
+      "EV": 12054,
+      "Universal": 112377,
+      "total": 145957,
+      "ev_share_pct": 8.26
+    },
+    {
+      "Date": "2024-04",
+      "is_forecast": false,
+      "ICE": 19768,
+      "EV": 13373,
+      "Universal": 113199,
+      "total": 146340,
+      "ev_share_pct": 9.14
+    },
+    {
+      "Date": "2024-05",
+      "is_forecast": false,
+      "ICE": 23593,
+      "EV": 12309,
+      "Universal": 115028,
+      "total": 150930,
+      "ev_share_pct": 8.16
+    },
+    {
+      "Date": "2024-06",
+      "is_forecast": false,
+      "ICE": 18427,
+      "EV": 12339,
+      "Universal": 107059,
+      "total": 137825,
+      "ev_share_pct": 8.95
+    },
+    {
+      "Date": "2024-07",
+      "is_forecast": false,
+      "ICE": 19693,
+      "EV": 12954,
+      "Universal": 115137,
+      "total": 147784,
+      "ev_share_pct": 8.77
+    },
+    {
+      "Date": "2024-08",
+      "is_forecast": false,
+      "ICE": 18508,
+      "EV": 12528,
+      "Universal": 106762,
+      "total": 137798,
+      "ev_share_pct": 9.09
+    },
+    {
+      "Date": "2024-09",
+      "is_forecast": false,
+      "ICE": 21942,
+      "EV": 16879,
+      "Universal": 122529,
+      "total": 161350,
+      "ev_share_pct": 10.46
+    },
+    {
+      "Date": "2024-10",
+      "is_forecast": false,
+      "ICE": 20288,
+      "EV": 16944,
+      "Universal": 123493,
+      "total": 160725,
+      "ev_share_pct": 10.54
+    },
+    {
+      "Date": "2024-11",
+      "is_forecast": false,
+      "ICE": 20259,
+      "EV": 15315,
+      "Universal": 118496,
+      "total": 154070,
+      "ev_share_pct": 9.94
+    },
+    {
+      "Date": "2024-12",
+      "is_forecast": false,
+      "ICE": 17423,
+      "EV": 15717,
+      "Universal": 109788,
+      "total": 142928,
+      "ev_share_pct": 11.0
+    },
+    {
+      "Date": "2025-01",
+      "is_forecast": false,
+      "ICE": 18641,
+      "EV": 15003,
+      "Universal": 112674,
+      "total": 146318,
+      "ev_share_pct": 10.25
+    },
+    {
+      "Date": "2025-02",
+      "is_forecast": false,
+      "ICE": 17537,
+      "EV": 13882,
+      "Universal": 111300,
+      "total": 142719,
+      "ev_share_pct": 9.73
+    },
+    {
+      "Date": "2025-03",
+      "is_forecast": false,
+      "ICE": 19994,
+      "EV": 15129,
+      "Universal": 122243,
+      "total": 157366,
+      "ev_share_pct": 9.61
+    },
+    {
+      "Date": "2025-04",
+      "is_forecast": false,
+      "ICE": 24898,
+      "EV": 15237,
+      "Universal": 121967,
+      "total": 162102,
+      "ev_share_pct": 9.4
+    },
+    {
+      "Date": "2025-05",
+      "is_forecast": false,
+      "ICE": 30735,
+      "EV": 14782,
+      "Universal": 118371,
+      "total": 163888,
+      "ev_share_pct": 9.02
+    },
+    {
+      "Date": "2025-06",
+      "is_forecast": false,
+      "ICE": 17051,
+      "EV": 13618,
+      "Universal": 105322,
+      "total": 135991,
+      "ev_share_pct": 10.01
+    },
+    {
+      "Date": "2025-07",
+      "is_forecast": false,
+      "ICE": 18120,
+      "EV": 13941,
+      "Universal": 102729,
+      "total": 134790,
+      "ev_share_pct": 10.34
+    },
+    {
+      "Date": "2025-08",
+      "is_forecast": false,
+      "ICE": 15574,
+      "EV": 11945,
+      "Universal": 95141,
+      "total": 122660,
+      "ev_share_pct": 9.74
+    },
+    {
+      "Date": "2025-09",
+      "is_forecast": false,
+      "ICE": 19205,
+      "EV": 13528,
+      "Universal": 117099,
+      "total": 149832,
+      "ev_share_pct": 9.03
+    },
+    {
+      "Date": "2025-10",
+      "is_forecast": false,
+      "ICE": 17776,
+      "EV": 13302,
+      "Universal": 115665,
+      "total": 146743,
+      "ev_share_pct": 9.06
+    },
+    {
+      "Date": "2025-11",
+      "is_forecast": false,
+      "ICE": 18211,
+      "EV": 13046,
+      "Universal": 114958,
+      "total": 146215,
+      "ev_share_pct": 8.92
+    },
+    {
+      "Date": "2025-12",
+      "is_forecast": false,
+      "ICE": 15801,
+      "EV": 11987,
+      "Universal": 92834,
+      "total": 120622,
+      "ev_share_pct": 9.94
+    },
+    {
+      "Date": "2026-01",
+      "is_forecast": false,
+      "ICE": 16325,
+      "EV": 11565,
+      "Universal": 99286,
+      "total": 127176,
+      "ev_share_pct": 9.09
+    },
+    {
+      "Date": "2026-02",
+      "is_forecast": false,
+      "ICE": 16233,
+      "EV": 11758,
+      "Universal": 92996,
+      "total": 120987,
+      "ev_share_pct": 9.72
+    },
+    {
+      "Date": "2026-03",
+      "is_forecast": false,
+      "ICE": 19917,
+      "EV": 13399,
+      "Universal": 113420,
+      "total": 146736,
+      "ev_share_pct": 9.13
+    },
+    {
+      "Date": "2026-04",
+      "is_forecast": false,
+      "ICE": 18869,
+      "EV": 20813,
+      "Universal": 114663,
+      "total": 154345,
+      "ev_share_pct": 13.48
+    },
+    {
+      "Date": "2026-05",
+      "is_forecast": false,
+      "ICE": 25822,
+      "EV": 14372,
+      "Universal": 116793,
+      "total": 156987,
+      "ev_share_pct": 9.15
+    },
+    {
+      "Date": "2026-06",
+      "is_forecast": false,
+      "ICE": 18591,
+      "EV": 13310,
+      "Universal": 111213,
+      "total": 143114,
+      "ev_share_pct": 9.3
+    },
+    {
+      "Date": "2026-07",
+      "is_forecast": false,
+      "ICE": 18919,
+      "EV": 14864,
+      "Universal": 113712,
+      "total": 147495,
+      "ev_share_pct": 10.08
+    },
+    {
+      "Date": "2026-08",
+      "is_forecast": false,
+      "ICE": 17544,
+      "EV": 13874,
+      "Universal": 103352,
+      "total": 134770,
+      "ev_share_pct": 10.29
+    },
+    {
+      "Date": "2026-09",
+      "is_forecast": false,
+      "ICE": 20585,
+      "EV": 16685,
+      "Universal": 123424,
+      "total": 160694,
+      "ev_share_pct": 10.38
+    },
+    {
+      "Date": "2026-10",
+      "is_forecast": false,
+      "ICE": 19279,
+      "EV": 17615,
+      "Universal": 126011,
+      "total": 162905,
+      "ev_share_pct": 10.81
+    },
+    {
+      "Date": "2026-11",
+      "is_forecast": true,
+      "ICE": 18372,
+      "EV": 17401,
+      "Universal": 113776,
+      "total": 149549,
+      "ev_share_pct": 11.64
+    },
+    {
+      "Date": "2026-12",
+      "is_forecast": true,
+      "ICE": 16718,
+      "EV": 16961,
+      "Universal": 107082,
+      "total": 140761,
+      "ev_share_pct": 12.05
+    },
+    {
+      "Date": "2027-01",
+      "is_forecast": true,
+      "ICE": 17223,
+      "EV": 16015,
+      "Universal": 110597,
+      "total": 143835,
+      "ev_share_pct": 11.13
+    },
+    {
+      "Date": "2027-02",
+      "is_forecast": true,
+      "ICE": 17008,
+      "EV": 16549,
+      "Universal": 107090,
+      "total": 140647,
+      "ev_share_pct": 11.77
+    },
+    {
+      "Date": "2027-03",
+      "is_forecast": true,
+      "ICE": 18807,
+      "EV": 17885,
+      "Universal": 118974,
+      "total": 155666,
+      "ev_share_pct": 11.49
+    },
+    {
+      "Date": "2027-04",
+      "is_forecast": true,
+      "ICE": 18308,
+      "EV": 18091,
+      "Universal": 120285,
+      "total": 156684,
+      "ev_share_pct": 11.55
+    },
+    {
+      "Date": "2027-05",
+      "is_forecast": true,
+      "ICE": 19665,
+      "EV": 17984,
+      "Universal": 119307,
+      "total": 156956,
+      "ev_share_pct": 11.46
+    },
+    {
+      "Date": "2027-06",
+      "is_forecast": true,
+      "ICE": 16811,
+      "EV": 17248,
+      "Universal": 111649,
+      "total": 145708,
+      "ev_share_pct": 11.84
+    },
+    {
+      "Date": "2027-07",
+      "is_forecast": true,
+      "ICE": 17842,
+      "EV": 17590,
+      "Universal": 113736,
+      "total": 149168,
+      "ev_share_pct": 11.79
+    },
+    {
+      "Date": "2027-08",
+      "is_forecast": true,
+      "ICE": 16536,
+      "EV": 16853,
+      "Universal": 104804,
+      "total": 138193,
+      "ev_share_pct": 12.2
+    },
+    {
+      "Date": "2027-09",
+      "is_forecast": true,
+      "ICE": 17595,
+      "EV": 17949,
+      "Universal": 116262,
+      "total": 151806,
+      "ev_share_pct": 11.82
+    },
+    {
+      "Date": "2027-10",
+      "is_forecast": true,
+      "ICE": 17242,
+      "EV": 18972,
+      "Universal": 118207,
+      "total": 154421,
+      "ev_share_pct": 12.29
+    },
+    {
+      "Date": "2027-11",
+      "is_forecast": true,
+      "ICE": 17958,
+      "EV": 18655,
+      "Universal": 115395,
+      "total": 152008,
+      "ev_share_pct": 12.27
+    },
+    {
+      "Date": "2027-12",
+      "is_forecast": true,
+      "ICE": 15585,
+      "EV": 17899,
+      "Universal": 104410,
+      "total": 137894,
+      "ev_share_pct": 12.98
+    },
+    {
+      "Date": "2028-01",
+      "is_forecast": true,
+      "ICE": 16259,
+      "EV": 17204,
+      "Universal": 110438,
+      "total": 143901,
+      "ev_share_pct": 11.96
+    },
+    {
+      "Date": "2028-02",
+      "is_forecast": true,
+      "ICE": 15823,
+      "EV": 17614,
+      "Universal": 106825,
+      "total": 140262,
+      "ev_share_pct": 12.56
+    },
+    {
+      "Date": "2028-03",
+      "is_forecast": true,
+      "ICE": 17369,
+      "EV": 18667,
+      "Universal": 116769,
+      "total": 152805,
+      "ev_share_pct": 12.22
+    },
+    {
+      "Date": "2028-04",
+      "is_forecast": true,
+      "ICE": 16969,
+      "EV": 19483,
+      "Universal": 118763,
+      "total": 155215,
+      "ev_share_pct": 12.55
+    },
+    {
+      "Date": "2028-05",
+      "is_forecast": true,
+      "ICE": 18288,
+      "EV": 19062,
+      "Universal": 118233,
+      "total": 155583,
+      "ev_share_pct": 12.25
     }
   ]
 }

@@ -14,249 +14,249 @@
     },
     {
       "model": "Global LightGBM (Multi-Horizon)",
-      "wape": 39.5,
-      "bias": 10.18
+      "wape": 32.82,
+      "bias": -2.6
     }
   ],
   "by_family": [
     {
       "family": "Brake & Safety Systems",
-      "lgb_wape": 35.64,
-      "naive_wape": 37.65,
-      "lgb_bias": -0.46
+      "lgb_wape": 30.74,
+      "naive_wape": 37.64,
+      "lgb_bias": -6.37
     },
     {
       "family": "Chassis & Structural",
-      "lgb_wape": 33.48,
+      "lgb_wape": 30.2,
       "naive_wape": 35.78,
-      "lgb_bias": 5.65
+      "lgb_bias": -1.41
     },
     {
       "family": "Electrical Assemblies",
-      "lgb_wape": 54.8,
-      "naive_wape": 43.07,
-      "lgb_bias": 28.05
+      "lgb_wape": 39.18,
+      "naive_wape": 43.08,
+      "lgb_bias": 6.11
     },
     {
       "family": "Hydraulic Systems",
-      "lgb_wape": 40.49,
-      "naive_wape": 38.62,
-      "lgb_bias": 16.5
+      "lgb_wape": 31.21,
+      "naive_wape": 38.59,
+      "lgb_bias": 0.1
     },
     {
       "family": "Powertrain Components",
-      "lgb_wape": 38.01,
-      "naive_wape": 37.26,
-      "lgb_bias": 9.45
+      "lgb_wape": 32.45,
+      "naive_wape": 37.25,
+      "lgb_bias": -3.22
     },
     {
       "family": "Precision Machined Parts",
-      "lgb_wape": 39.47,
+      "lgb_wape": 33.08,
       "naive_wape": 37.84,
-      "lgb_bias": 13.9
+      "lgb_bias": -1.63
     },
     {
       "family": "Thermal Management",
-      "lgb_wape": 37.85,
+      "lgb_wape": 32.41,
       "naive_wape": 39.52,
-      "lgb_bias": 8.77
+      "lgb_bias": -5.7
     }
   ],
   "by_region": [
     {
       "region": "Asia Pacific",
-      "lgb_wape": 38.55,
-      "naive_wape": 37.17,
-      "lgb_bias": 10.06
+      "lgb_wape": 31.48,
+      "naive_wape": 37.16,
+      "lgb_bias": -4.45
     },
     {
       "region": "Europe",
-      "lgb_wape": 37.01,
-      "naive_wape": 35.91,
-      "lgb_bias": 12.31
+      "lgb_wape": 29.47,
+      "naive_wape": 35.9,
+      "lgb_bias": -1.71
     },
     {
       "region": "India",
-      "lgb_wape": 39.62,
+      "lgb_wape": 34.28,
       "naive_wape": 40.36,
-      "lgb_bias": 9.0
+      "lgb_bias": -2.95
     },
     {
       "region": "Latin America",
-      "lgb_wape": 42.34,
-      "naive_wape": 45.24,
-      "lgb_bias": 3.26
+      "lgb_wape": 36.77,
+      "naive_wape": 45.23,
+      "lgb_bias": -9.53
     },
     {
       "region": "Middle East & Africa",
-      "lgb_wape": 49.28,
+      "lgb_wape": 40.11,
       "naive_wape": 44.5,
-      "lgb_bias": 19.97
+      "lgb_bias": 8.45
     },
     {
       "region": "North America",
-      "lgb_wape": 35.48,
-      "naive_wape": 34.83,
-      "lgb_bias": 10.99
+      "lgb_wape": 28.94,
+      "naive_wape": 34.82,
+      "lgb_bias": -0.24
     }
   ],
   "by_horizon": [
     {
       "horizon": 1,
-      "lgb_wape": 37.41,
-      "naive_wape": 40.92
+      "lgb_wape": 32.69,
+      "naive_wape": 40.93
     },
     {
       "horizon": 2,
-      "lgb_wape": 36.84,
-      "naive_wape": 40.52
+      "lgb_wape": 32.98,
+      "naive_wape": 40.53
     },
     {
       "horizon": 3,
-      "lgb_wape": 34.54,
-      "naive_wape": 38.04
+      "lgb_wape": 28.7,
+      "naive_wape": 38.05
     },
     {
       "horizon": 4,
-      "lgb_wape": 38.01,
-      "naive_wape": 38.1
+      "lgb_wape": 29.77,
+      "naive_wape": 38.11
     },
     {
       "horizon": 5,
-      "lgb_wape": 40.36,
-      "naive_wape": 38.83
+      "lgb_wape": 31.35,
+      "naive_wape": 38.84
     },
     {
       "horizon": 6,
-      "lgb_wape": 39.29,
+      "lgb_wape": 33.43,
       "naive_wape": 39.82
     },
     {
       "horizon": 7,
-      "lgb_wape": 42.54,
-      "naive_wape": 39.89
+      "lgb_wape": 35.75,
+      "naive_wape": 39.88
     },
     {
       "horizon": 8,
-      "lgb_wape": 43.67,
+      "lgb_wape": 36.37,
       "naive_wape": 41.46
     },
     {
       "horizon": 9,
-      "lgb_wape": 43.81,
+      "lgb_wape": 34.24,
       "naive_wape": 42.9
     },
     {
       "horizon": 10,
-      "lgb_wape": 46.94,
+      "lgb_wape": 33.47,
       "naive_wape": 36.62
     },
     {
       "horizon": 11,
-      "lgb_wape": 45.47,
-      "naive_wape": 38.29
+      "lgb_wape": 34.81,
+      "naive_wape": 38.27
     },
     {
       "horizon": 12,
-      "lgb_wape": 40.94,
-      "naive_wape": 38.44
+      "lgb_wape": 34.38,
+      "naive_wape": 38.43
     },
     {
       "horizon": 13,
-      "lgb_wape": 40.0,
-      "naive_wape": 40.88
+      "lgb_wape": 34.91,
+      "naive_wape": 40.89
     },
     {
       "horizon": 14,
-      "lgb_wape": 38.51,
-      "naive_wape": 40.82
+      "lgb_wape": 33.81,
+      "naive_wape": 40.77
     },
     {
       "horizon": 15,
-      "lgb_wape": 35.96,
-      "naive_wape": 38.77
+      "lgb_wape": 31.55,
+      "naive_wape": 38.78
     },
     {
       "horizon": 16,
-      "lgb_wape": 37.88,
-      "naive_wape": 38.57
+      "lgb_wape": 32.17,
+      "naive_wape": 38.55
     },
     {
       "horizon": 17,
-      "lgb_wape": 38.85,
-      "naive_wape": 38.22
+      "lgb_wape": 32.23,
+      "naive_wape": 38.21
     },
     {
       "horizon": 18,
-      "lgb_wape": 35.84,
-      "naive_wape": 36.52
+      "lgb_wape": 30.62,
+      "naive_wape": 36.48
     },
     {
       "horizon": 19,
-      "lgb_wape": 37.11,
-      "naive_wape": 35.64
+      "lgb_wape": 30.47,
+      "naive_wape": 35.62
     }
   ],
   "feature_importance": [
     {
-      "feature": "seas_month_mean",
-      "importance": 2220
-    },
-    {
       "feature": "Unit_Price_USD",
-      "importance": 1601
+      "importance": 1859
     },
     {
       "feature": "SKU_ID_cat",
-      "importance": 1492
+      "importance": 1747
     },
     {
       "feature": "hist_std",
-      "importance": 1328
-    },
-    {
-      "feature": "hist_last",
-      "importance": 1129
-    },
-    {
-      "feature": "Intermittency_Class_cat",
-      "importance": 957
-    },
-    {
-      "feature": "hist_med",
-      "importance": 902
-    },
-    {
-      "feature": "hist_last3",
-      "importance": 893
+      "importance": 1608
     },
     {
       "feature": "hist_zero_rate",
-      "importance": 784
+      "importance": 1227
+    },
+    {
+      "feature": "level_ratio_12_all",
+      "importance": 874
+    },
+    {
+      "feature": "hist_med",
+      "importance": 857
     },
     {
       "feature": "hist_mean",
-      "importance": 749
+      "importance": 848
     },
     {
-      "feature": "hist_last6",
-      "importance": 682
+      "feature": "Region_cat",
+      "importance": 762
+    },
+    {
+      "feature": "Powertrain_Application_cat",
+      "importance": 723
+    },
+    {
+      "feature": "hist_last24",
+      "importance": 688
+    },
+    {
+      "feature": "Intermittency_Class_cat",
+      "importance": 685
     },
     {
       "feature": "hist_last12",
-      "importance": 659
+      "importance": 680
     },
     {
-      "feature": "Auto_Production_YoY_Pct_lag3",
-      "importance": 587
+      "feature": "level_ratio_6_12",
+      "importance": 664
     },
     {
-      "feature": "horizon",
-      "importance": 524
+      "feature": "hist_last3",
+      "importance": 640
     },
     {
-      "feature": "Raw_Material_Cost_Index",
-      "importance": 496
+      "feature": "hist_last12_zero",
+      "importance": 600
     }
   ]
 }
