@@ -1,6 +1,6 @@
 # Celeris Automobili Industrial — Demand Forecasting & Planning Control Tower
 
-**Live Interactive Control Tower:** [https://idyllic-piroshki-3663a7.netlify.app](https://idyllic-piroshki-3663a7.netlify.app)
+**Live Interactive Control Tower:** [https://mks-control-tower.netlify.app](https://mks-control-tower.netlify.app)
 
 End-to-end demand cleansing, unconstrained-demand recovery, multi-horizon LightGBM forecasting (`2026-11` → `2028-05`), and interactive 9-tab Planning Control Tower for **Celeris Automobili Industrial** (`601` SKUs · `7` Product Families · `6` Global Regions).
 
