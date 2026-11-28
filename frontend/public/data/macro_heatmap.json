@@ -1,0 +1,1643 @@
+{
+  "indicators": [
+    "ISM_Manufacturing_PMI",
+    "Auto_Production_YoY_Pct",
+    "Vehicle_Inventory_Days",
+    "Raw_Material_Cost_Index",
+    "New_Vehicle_Orders_Index",
+    "Industrial_Util_Rate_Pct",
+    "Fuel_Price_Index",
+    "EV_Adoption_Index"
+  ],
+  "rows": [
+    {
+      "family": "Brake & Safety Systems",
+      "indicator": "ISM_Manufacturing_PMI",
+      "best_lag": 0,
+      "correlation": 0.166
+    },
+    {
+      "family": "Brake & Safety Systems",
+      "indicator": "Auto_Production_YoY_Pct",
+      "best_lag": 0,
+      "correlation": 0.601
+    },
+    {
+      "family": "Brake & Safety Systems",
+      "indicator": "Vehicle_Inventory_Days",
+      "best_lag": 0,
+      "correlation": -0.21
+    },
+    {
+      "family": "Brake & Safety Systems",
+      "indicator": "Raw_Material_Cost_Index",
+      "best_lag": 0,
+      "correlation": 0.167
+    },
+    {
+      "family": "Brake & Safety Systems",
+      "indicator": "New_Vehicle_Orders_Index",
+      "best_lag": 0,
+      "correlation": 0.565
+    },
+    {
+      "family": "Brake & Safety Systems",
+      "indicator": "Industrial_Util_Rate_Pct",
+      "best_lag": 0,
+      "correlation": 0.464
+    },
+    {
+      "family": "Brake & Safety Systems",
+      "indicator": "Fuel_Price_Index",
+      "best_lag": 0,
+      "correlation": 0.241
+    },
+    {
+      "family": "Brake & Safety Systems",
+      "indicator": "EV_Adoption_Index",
+      "best_lag": 0,
+      "correlation": 0.691
+    },
+    {
+      "family": "Chassis & Structural",
+      "indicator": "ISM_Manufacturing_PMI",
+      "best_lag": 6,
+      "correlation": -0.076
+    },
+    {
+      "family": "Chassis & Structural",
+      "indicator": "Auto_Production_YoY_Pct",
+      "best_lag": 0,
+      "correlation": 0.608
+    },
+    {
+      "family": "Chassis & Structural",
+      "indicator": "Vehicle_Inventory_Days",
+      "best_lag": 0,
+      "correlation": 0.048
+    },
+    {
+      "family": "Chassis & Structural",
+      "indicator": "Raw_Material_Cost_Index",
+      "best_lag": 6,
+      "correlation": -0.036
+    },
+    {
+      "family": "Chassis & Structural",
+      "indicator": "New_Vehicle_Orders_Index",
+      "best_lag": 0,
+      "correlation": 0.486
+    },
+    {
+      "family": "Chassis & Structural",
+      "indicator": "Industrial_Util_Rate_Pct",
+      "best_lag": 0,
+      "correlation": 0.516
+    },
+    {
+      "family": "Chassis & Structural",
+      "indicator": "Fuel_Price_Index",
+      "best_lag": 6,
+      "correlation": 0.194
+    },
+    {
+      "family": "Chassis & Structural",
+      "indicator": "EV_Adoption_Index",
+      "best_lag": 0,
+      "correlation": 0.683
+    },
+    {
+      "family": "Electrical Assemblies",
+      "indicator": "ISM_Manufacturing_PMI",
+      "best_lag": 2,
+      "correlation": 0.175
+    },
+    {
+      "family": "Electrical Assemblies",
+      "indicator": "Auto_Production_YoY_Pct",
+      "best_lag": 0,
+      "correlation": 0.508
+    },
+    {
+      "family": "Electrical Assemblies",
+      "indicator": "Vehicle_Inventory_Days",
+      "best_lag": 0,
+      "correlation": -0.131
+    },
+    {
+      "family": "Electrical Assemblies",
+      "indicator": "Raw_Material_Cost_Index",
+      "best_lag": 2,
+      "correlation": 0.184
+    },
+    {
+      "family": "Electrical Assemblies",
+      "indicator": "New_Vehicle_Orders_Index",
+      "best_lag": 1,
+      "correlation": 0.544
+    },
+    {
+      "family": "Electrical Assemblies",
+      "indicator": "Industrial_Util_Rate_Pct",
+      "best_lag": 0,
+      "correlation": 0.599
+    },
+    {
+      "family": "Electrical Assemblies",
+      "indicator": "Fuel_Price_Index",
+      "best_lag": 5,
+      "correlation": 0.254
+    },
+    {
+      "family": "Electrical Assemblies",
+      "indicator": "EV_Adoption_Index",
+      "best_lag": 0,
+      "correlation": 0.744
+    },
+    {
+      "family": "Hydraulic Systems",
+      "indicator": "ISM_Manufacturing_PMI",
+      "best_lag": 0,
+      "correlation": 0.432
+    },
+    {
+      "family": "Hydraulic Systems",
+      "indicator": "Auto_Production_YoY_Pct",
+      "best_lag": 0,
+      "correlation": 0.448
+    },
+    {
+      "family": "Hydraulic Systems",
+      "indicator": "Vehicle_Inventory_Days",
+      "best_lag": 0,
+      "correlation": -0.41
+    },
+    {
+      "family": "Hydraulic Systems",
+      "indicator": "Raw_Material_Cost_Index",
+      "best_lag": 1,
+      "correlation": 0.432
+    },
+    {
+      "family": "Hydraulic Systems",
+      "indicator": "New_Vehicle_Orders_Index",
+      "best_lag": 0,
+      "correlation": 0.671
+    },
+    {
+      "family": "Hydraulic Systems",
+      "indicator": "Industrial_Util_Rate_Pct",
+      "best_lag": 0,
+      "correlation": 0.623
+    },
+    {
+      "family": "Hydraulic Systems",
+      "indicator": "Fuel_Price_Index",
+      "best_lag": 0,
+      "correlation": 0.478
+    },
+    {
+      "family": "Hydraulic Systems",
+      "indicator": "EV_Adoption_Index",
+      "best_lag": 0,
+      "correlation": 0.494
+    },
+    {
+      "family": "Powertrain Components",
+      "indicator": "ISM_Manufacturing_PMI",
+      "best_lag": 6,
+      "correlation": 0.227
+    },
+    {
+      "family": "Powertrain Components",
+      "indicator": "Auto_Production_YoY_Pct",
+      "best_lag": 1,
+      "correlation": 0.486
+    },
+    {
+      "family": "Powertrain Components",
+      "indicator": "Vehicle_Inventory_Days",
+      "best_lag": 6,
+      "correlation": -0.217
+    },
+    {
+      "family": "Powertrain Components",
+      "indicator": "Raw_Material_Cost_Index",
+      "best_lag": 1,
+      "correlation": 0.293
+    },
+    {
+      "family": "Powertrain Components",
+      "indicator": "New_Vehicle_Orders_Index",
+      "best_lag": 0,
+      "correlation": 0.558
+    },
+    {
+      "family": "Powertrain Components",
+      "indicator": "Industrial_Util_Rate_Pct",
+      "best_lag": 0,
+      "correlation": 0.724
+    },
+    {
+      "family": "Powertrain Components",
+      "indicator": "Fuel_Price_Index",
+      "best_lag": 0,
+      "correlation": 0.429
+    },
+    {
+      "family": "Powertrain Components",
+      "indicator": "EV_Adoption_Index",
+      "best_lag": 0,
+      "correlation": 0.497
+    },
+    {
+      "family": "Precision Machined Parts",
+      "indicator": "ISM_Manufacturing_PMI",
+      "best_lag": 1,
+      "correlation": 0.251
+    },
+    {
+      "family": "Precision Machined Parts",
+      "indicator": "Auto_Production_YoY_Pct",
+      "best_lag": 0,
+      "correlation": 0.55
+    },
+    {
+      "family": "Precision Machined Parts",
+      "indicator": "Vehicle_Inventory_Days",
+      "best_lag": 4,
+      "correlation": -0.236
+    },
+    {
+      "family": "Precision Machined Parts",
+      "indicator": "Raw_Material_Cost_Index",
+      "best_lag": 3,
+      "correlation": 0.253
+    },
+    {
+      "family": "Precision Machined Parts",
+      "indicator": "New_Vehicle_Orders_Index",
+      "best_lag": 0,
+      "correlation": 0.623
+    },
+    {
+      "family": "Precision Machined Parts",
+      "indicator": "Industrial_Util_Rate_Pct",
+      "best_lag": 0,
+      "correlation": 0.75
+    },
+    {
+      "family": "Precision Machined Parts",
+      "indicator": "Fuel_Price_Index",
+      "best_lag": 0,
+      "correlation": 0.373
+    },
+    {
+      "family": "Precision Machined Parts",
+      "indicator": "EV_Adoption_Index",
+      "best_lag": 0,
+      "correlation": 0.593
+    },
+    {
+      "family": "Thermal Management",
+      "indicator": "ISM_Manufacturing_PMI",
+      "best_lag": 0,
+      "correlation": 0.341
+    },
+    {
+      "family": "Thermal Management",
+      "indicator": "Auto_Production_YoY_Pct",
+      "best_lag": 0,
+      "correlation": 0.591
+    },
+    {
+      "family": "Thermal Management",
+      "indicator": "Vehicle_Inventory_Days",
+      "best_lag": 0,
+      "correlation": -0.094
+    },
+    {
+      "family": "Thermal Management",
+      "indicator": "Raw_Material_Cost_Index",
+      "best_lag": 0,
+      "correlation": 0.173
+    },
+    {
+      "family": "Thermal Management",
+      "indicator": "New_Vehicle_Orders_Index",
+      "best_lag": 0,
+      "correlation": 0.567
+    },
+    {
+      "family": "Thermal Management",
+      "indicator": "Industrial_Util_Rate_Pct",
+      "best_lag": 0,
+      "correlation": 0.467
+    },
+    {
+      "family": "Thermal Management",
+      "indicator": "Fuel_Price_Index",
+      "best_lag": 0,
+      "correlation": 0.2
+    },
+    {
+      "family": "Thermal Management",
+      "indicator": "EV_Adoption_Index",
+      "best_lag": 0,
+      "correlation": 0.349
+    }
+  ],
+  "best_by_family": {
+    "Brake & Safety Systems": {
+      "indicator": "EV_Adoption_Index",
+      "lag": 0,
+      "correlation": 0.691
+    },
+    "Chassis & Structural": {
+      "indicator": "EV_Adoption_Index",
+      "lag": 0,
+      "correlation": 0.683
+    },
+    "Electrical Assemblies": {
+      "indicator": "EV_Adoption_Index",
+      "lag": 0,
+      "correlation": 0.744
+    },
+    "Hydraulic Systems": {
+      "indicator": "New_Vehicle_Orders_Index",
+      "lag": 0,
+      "correlation": 0.671
+    },
+    "Powertrain Components": {
+      "indicator": "Industrial_Util_Rate_Pct",
+      "lag": 0,
+      "correlation": 0.724
+    },
+    "Precision Machined Parts": {
+      "indicator": "Industrial_Util_Rate_Pct",
+      "lag": 0,
+      "correlation": 0.75
+    },
+    "Thermal Management": {
+      "indicator": "Auto_Production_YoY_Pct",
+      "lag": 0,
+      "correlation": 0.591
+    }
+  },
+  "macro_series": [
+    {
+      "Date": "2019-01",
+      "ISM_Manufacturing_PMI": 54.0,
+      "Auto_Production_YoY_Pct": -1.5,
+      "Vehicle_Inventory_Days": 68.0,
+      "Raw_Material_Cost_Index": 91.7,
+      "New_Vehicle_Orders_Index": 98.0,
+      "Industrial_Util_Rate_Pct": 79.5,
+      "Fuel_Price_Index": 82.0,
+      "EV_Adoption_Index": 40.0
+    },
+    {
+      "Date": "2019-02",
+      "ISM_Manufacturing_PMI": 52.9,
+      "Auto_Production_YoY_Pct": -2.3,
+      "Vehicle_Inventory_Days": 67.9,
+      "Raw_Material_Cost_Index": 93.1,
+      "New_Vehicle_Orders_Index": 96.8,
+      "Industrial_Util_Rate_Pct": 79.4,
+      "Fuel_Price_Index": 83.0,
+      "EV_Adoption_Index": 40.3
+    },
+    {
+      "Date": "2019-03",
+      "ISM_Manufacturing_PMI": 52.7,
+      "Auto_Production_YoY_Pct": -3.2,
+      "Vehicle_Inventory_Days": 69.4,
+      "Raw_Material_Cost_Index": 95.0,
+      "New_Vehicle_Orders_Index": 94.7,
+      "Industrial_Util_Rate_Pct": 79.0,
+      "Fuel_Price_Index": 83.6,
+      "EV_Adoption_Index": 40.8
+    },
+    {
+      "Date": "2019-04",
+      "ISM_Manufacturing_PMI": 52.0,
+      "Auto_Production_YoY_Pct": -1.9,
+      "Vehicle_Inventory_Days": 68.7,
+      "Raw_Material_Cost_Index": 91.9,
+      "New_Vehicle_Orders_Index": 95.3,
+      "Industrial_Util_Rate_Pct": 79.2,
+      "Fuel_Price_Index": 83.9,
+      "EV_Adoption_Index": 41.3
+    },
+    {
+      "Date": "2019-05",
+      "ISM_Manufacturing_PMI": 51.8,
+      "Auto_Production_YoY_Pct": -1.4,
+      "Vehicle_Inventory_Days": 68.9,
+      "Raw_Material_Cost_Index": 90.1,
+      "New_Vehicle_Orders_Index": 98.1,
+      "Industrial_Util_Rate_Pct": 79.5,
+      "Fuel_Price_Index": 86.8,
+      "EV_Adoption_Index": 42.1
+    },
+    {
+      "Date": "2019-06",
+      "ISM_Manufacturing_PMI": 50.1,
+      "Auto_Production_YoY_Pct": -1.8,
+      "Vehicle_Inventory_Days": 69.3,
+      "Raw_Material_Cost_Index": 89.8,
+      "New_Vehicle_Orders_Index": 98.1,
+      "Industrial_Util_Rate_Pct": 78.5,
+      "Fuel_Price_Index": 89.0,
+      "EV_Adoption_Index": 42.5
+    },
+    {
+      "Date": "2019-07",
+      "ISM_Manufacturing_PMI": 49.3,
+      "Auto_Production_YoY_Pct": -1.3,
+      "Vehicle_Inventory_Days": 69.7,
+      "Raw_Material_Cost_Index": 91.3,
+      "New_Vehicle_Orders_Index": 97.9,
+      "Industrial_Util_Rate_Pct": 78.1,
+      "Fuel_Price_Index": 87.3,
+      "EV_Adoption_Index": 43.0
+    },
+    {
+      "Date": "2019-08",
+      "ISM_Manufacturing_PMI": 48.7,
+      "Auto_Production_YoY_Pct": -4.3,
+      "Vehicle_Inventory_Days": 70.1,
+      "Raw_Material_Cost_Index": 88.8,
+      "New_Vehicle_Orders_Index": 97.0,
+      "Industrial_Util_Rate_Pct": 77.5,
+      "Fuel_Price_Index": 86.9,
+      "EV_Adoption_Index": 43.4
+    },
+    {
+      "Date": "2019-09",
+      "ISM_Manufacturing_PMI": 48.9,
+      "Auto_Production_YoY_Pct": -5.7,
+      "Vehicle_Inventory_Days": 70.4,
+      "Raw_Material_Cost_Index": 88.8,
+      "New_Vehicle_Orders_Index": 98.1,
+      "Industrial_Util_Rate_Pct": 77.3,
+      "Fuel_Price_Index": 87.5,
+      "EV_Adoption_Index": 44.3
+    },
+    {
+      "Date": "2019-10",
+      "ISM_Manufacturing_PMI": 48.8,
+      "Auto_Production_YoY_Pct": -3.5,
+      "Vehicle_Inventory_Days": 69.6,
+      "Raw_Material_Cost_Index": 87.0,
+      "New_Vehicle_Orders_Index": 96.3,
+      "Industrial_Util_Rate_Pct": 77.2,
+      "Fuel_Price_Index": 86.2,
+      "EV_Adoption_Index": 44.8
+    },
+    {
+      "Date": "2019-11",
+      "ISM_Manufacturing_PMI": 48.6,
+      "Auto_Production_YoY_Pct": -3.3,
+      "Vehicle_Inventory_Days": 69.4,
+      "Raw_Material_Cost_Index": 86.2,
+      "New_Vehicle_Orders_Index": 96.5,
+      "Industrial_Util_Rate_Pct": 76.8,
+      "Fuel_Price_Index": 83.5,
+      "EV_Adoption_Index": 44.9
+    },
+    {
+      "Date": "2019-12",
+      "ISM_Manufacturing_PMI": 48.4,
+      "Auto_Production_YoY_Pct": -4.9,
+      "Vehicle_Inventory_Days": 70.1,
+      "Raw_Material_Cost_Index": 85.9,
+      "New_Vehicle_Orders_Index": 96.5,
+      "Industrial_Util_Rate_Pct": 76.8,
+      "Fuel_Price_Index": 86.8,
+      "EV_Adoption_Index": 44.9
+    },
+    {
+      "Date": "2020-01",
+      "ISM_Manufacturing_PMI": 49.4,
+      "Auto_Production_YoY_Pct": -6.4,
+      "Vehicle_Inventory_Days": 75.8,
+      "Raw_Material_Cost_Index": 85.1,
+      "New_Vehicle_Orders_Index": 94.4,
+      "Industrial_Util_Rate_Pct": 76.2,
+      "Fuel_Price_Index": 79.1,
+      "EV_Adoption_Index": 45.4
+    },
+    {
+      "Date": "2020-02",
+      "ISM_Manufacturing_PMI": 51.1,
+      "Auto_Production_YoY_Pct": -9.7,
+      "Vehicle_Inventory_Days": 82.1,
+      "Raw_Material_Cost_Index": 84.2,
+      "New_Vehicle_Orders_Index": 93.7,
+      "Industrial_Util_Rate_Pct": 75.7,
+      "Fuel_Price_Index": 71.8,
+      "EV_Adoption_Index": 46.1
+    },
+    {
+      "Date": "2020-03",
+      "ISM_Manufacturing_PMI": 45.4,
+      "Auto_Production_YoY_Pct": -26.6,
+      "Vehicle_Inventory_Days": 85.7,
+      "Raw_Material_Cost_Index": 83.1,
+      "New_Vehicle_Orders_Index": 76.2,
+      "Industrial_Util_Rate_Pct": 75.3,
+      "Fuel_Price_Index": 65.3,
+      "EV_Adoption_Index": 46.6
+    },
+    {
+      "Date": "2020-04",
+      "ISM_Manufacturing_PMI": 41.1,
+      "Auto_Production_YoY_Pct": -45.4,
+      "Vehicle_Inventory_Days": 71.8,
+      "Raw_Material_Cost_Index": 82.8,
+      "New_Vehicle_Orders_Index": 60.1,
+      "Industrial_Util_Rate_Pct": 64.9,
+      "Fuel_Price_Index": 56.6,
+      "EV_Adoption_Index": 47.4
+    },
+    {
+      "Date": "2020-05",
+      "ISM_Manufacturing_PMI": 42.9,
+      "Auto_Production_YoY_Pct": -36.4,
+      "Vehicle_Inventory_Days": 59.6,
+      "Raw_Material_Cost_Index": 85.5,
+      "New_Vehicle_Orders_Index": 69.8,
+      "Industrial_Util_Rate_Pct": 66.7,
+      "Fuel_Price_Index": 62.0,
+      "EV_Adoption_Index": 48.0
+    },
+    {
+      "Date": "2020-06",
+      "ISM_Manufacturing_PMI": 47.0,
+      "Auto_Production_YoY_Pct": -21.6,
+      "Vehicle_Inventory_Days": 57.4,
+      "Raw_Material_Cost_Index": 87.3,
+      "New_Vehicle_Orders_Index": 79.6,
+      "Industrial_Util_Rate_Pct": 68.7,
+      "Fuel_Price_Index": 64.1,
+      "EV_Adoption_Index": 49.1
+    },
+    {
+      "Date": "2020-07",
+      "ISM_Manufacturing_PMI": 53.6,
+      "Auto_Production_YoY_Pct": -6.9,
+      "Vehicle_Inventory_Days": 54.2,
+      "Raw_Material_Cost_Index": 91.1,
+      "New_Vehicle_Orders_Index": 85.5,
+      "Industrial_Util_Rate_Pct": 69.7,
+      "Fuel_Price_Index": 66.5,
+      "EV_Adoption_Index": 49.8
+    },
+    {
+      "Date": "2020-08",
+      "ISM_Manufacturing_PMI": 54.6,
+      "Auto_Production_YoY_Pct": -3.8,
+      "Vehicle_Inventory_Days": 50.9,
+      "Raw_Material_Cost_Index": 92.4,
+      "New_Vehicle_Orders_Index": 91.2,
+      "Industrial_Util_Rate_Pct": 71.1,
+      "Fuel_Price_Index": 69.0,
+      "EV_Adoption_Index": 50.7
+    },
+    {
+      "Date": "2020-09",
+      "ISM_Manufacturing_PMI": 57.1,
+      "Auto_Production_YoY_Pct": -0.6,
+      "Vehicle_Inventory_Days": 49.3,
+      "Raw_Material_Cost_Index": 93.6,
+      "New_Vehicle_Orders_Index": 95.9,
+      "Industrial_Util_Rate_Pct": 72.0,
+      "Fuel_Price_Index": 70.9,
+      "EV_Adoption_Index": 51.4
+    },
+    {
+      "Date": "2020-10",
+      "ISM_Manufacturing_PMI": 57.7,
+      "Auto_Production_YoY_Pct": 2.4,
+      "Vehicle_Inventory_Days": 46.2,
+      "Raw_Material_Cost_Index": 96.6,
+      "New_Vehicle_Orders_Index": 103.9,
+      "Industrial_Util_Rate_Pct": 72.4,
+      "Fuel_Price_Index": 72.8,
+      "EV_Adoption_Index": 51.9
+    },
+    {
+      "Date": "2020-11",
+      "ISM_Manufacturing_PMI": 58.7,
+      "Auto_Production_YoY_Pct": 4.8,
+      "Vehicle_Inventory_Days": 46.9,
+      "Raw_Material_Cost_Index": 98.0,
+      "New_Vehicle_Orders_Index": 105.7,
+      "Industrial_Util_Rate_Pct": 73.3,
+      "Fuel_Price_Index": 76.6,
+      "EV_Adoption_Index": 52.5
+    },
+    {
+      "Date": "2020-12",
+      "ISM_Manufacturing_PMI": 60.5,
+      "Auto_Production_YoY_Pct": 7.3,
+      "Vehicle_Inventory_Days": 42.9,
+      "Raw_Material_Cost_Index": 97.1,
+      "New_Vehicle_Orders_Index": 106.7,
+      "Industrial_Util_Rate_Pct": 73.7,
+      "Fuel_Price_Index": 80.1,
+      "EV_Adoption_Index": 52.9
+    },
+    {
+      "Date": "2021-01",
+      "ISM_Manufacturing_PMI": 60.5,
+      "Auto_Production_YoY_Pct": 9.8,
+      "Vehicle_Inventory_Days": 44.8,
+      "Raw_Material_Cost_Index": 102.0,
+      "New_Vehicle_Orders_Index": 109.0,
+      "Industrial_Util_Rate_Pct": 74.2,
+      "Fuel_Price_Index": 85.1,
+      "EV_Adoption_Index": 53.5
+    },
+    {
+      "Date": "2021-02",
+      "ISM_Manufacturing_PMI": 62.3,
+      "Auto_Production_YoY_Pct": 11.6,
+      "Vehicle_Inventory_Days": 45.6,
+      "Raw_Material_Cost_Index": 114.2,
+      "New_Vehicle_Orders_Index": 110.7,
+      "Industrial_Util_Rate_Pct": 74.9,
+      "Fuel_Price_Index": 84.3,
+      "EV_Adoption_Index": 54.5
+    },
+    {
+      "Date": "2021-03",
+      "ISM_Manufacturing_PMI": 63.6,
+      "Auto_Production_YoY_Pct": 15.7,
+      "Vehicle_Inventory_Days": 45.7,
+      "Raw_Material_Cost_Index": 120.3,
+      "New_Vehicle_Orders_Index": 113.8,
+      "Industrial_Util_Rate_Pct": 75.6,
+      "Fuel_Price_Index": 87.9,
+      "EV_Adoption_Index": 55.2
+    },
+    {
+      "Date": "2021-04",
+      "ISM_Manufacturing_PMI": 62.9,
+      "Auto_Production_YoY_Pct": 25.0,
+      "Vehicle_Inventory_Days": 41.4,
+      "Raw_Material_Cost_Index": 124.9,
+      "New_Vehicle_Orders_Index": 116.4,
+      "Industrial_Util_Rate_Pct": 76.5,
+      "Fuel_Price_Index": 90.8,
+      "EV_Adoption_Index": 56.5
+    },
+    {
+      "Date": "2021-05",
+      "ISM_Manufacturing_PMI": 62.5,
+      "Auto_Production_YoY_Pct": 36.9,
+      "Vehicle_Inventory_Days": 37.2,
+      "Raw_Material_Cost_Index": 134.3,
+      "New_Vehicle_Orders_Index": 115.3,
+      "Industrial_Util_Rate_Pct": 76.5,
+      "Fuel_Price_Index": 92.0,
+      "EV_Adoption_Index": 57.6
+    },
+    {
+      "Date": "2021-06",
+      "ISM_Manufacturing_PMI": 62.2,
+      "Auto_Production_YoY_Pct": 15.2,
+      "Vehicle_Inventory_Days": 34.4,
+      "Raw_Material_Cost_Index": 142.1,
+      "New_Vehicle_Orders_Index": 113.1,
+      "Industrial_Util_Rate_Pct": 76.9,
+      "Fuel_Price_Index": 94.6,
+      "EV_Adoption_Index": 58.1
+    },
+    {
+      "Date": "2021-07",
+      "ISM_Manufacturing_PMI": 61.7,
+      "Auto_Production_YoY_Pct": -8.8,
+      "Vehicle_Inventory_Days": 33.6,
+      "Raw_Material_Cost_Index": 144.3,
+      "New_Vehicle_Orders_Index": 112.7,
+      "Industrial_Util_Rate_Pct": 77.3,
+      "Fuel_Price_Index": 96.0,
+      "EV_Adoption_Index": 58.2
+    },
+    {
+      "Date": "2021-08",
+      "ISM_Manufacturing_PMI": 61.0,
+      "Auto_Production_YoY_Pct": -15.4,
+      "Vehicle_Inventory_Days": 28.0,
+      "Raw_Material_Cost_Index": 145.1,
+      "New_Vehicle_Orders_Index": 113.8,
+      "Industrial_Util_Rate_Pct": 77.8,
+      "Fuel_Price_Index": 98.2,
+      "EV_Adoption_Index": 59.5
+    },
+    {
+      "Date": "2021-09",
+      "ISM_Manufacturing_PMI": 60.6,
+      "Auto_Production_YoY_Pct": -22.9,
+      "Vehicle_Inventory_Days": 26.5,
+      "Raw_Material_Cost_Index": 143.7,
+      "New_Vehicle_Orders_Index": 113.7,
+      "Industrial_Util_Rate_Pct": 78.0,
+      "Fuel_Price_Index": 98.0,
+      "EV_Adoption_Index": 60.6
+    },
+    {
+      "Date": "2021-10",
+      "ISM_Manufacturing_PMI": 59.9,
+      "Auto_Production_YoY_Pct": -19.8,
+      "Vehicle_Inventory_Days": 26.5,
+      "Raw_Material_Cost_Index": 144.2,
+      "New_Vehicle_Orders_Index": 112.7,
+      "Industrial_Util_Rate_Pct": 77.8,
+      "Fuel_Price_Index": 99.0,
+      "EV_Adoption_Index": 61.3
+    },
+    {
+      "Date": "2021-11",
+      "ISM_Manufacturing_PMI": 59.1,
+      "Auto_Production_YoY_Pct": -16.8,
+      "Vehicle_Inventory_Days": 24.6,
+      "Raw_Material_Cost_Index": 147.7,
+      "New_Vehicle_Orders_Index": 110.7,
+      "Industrial_Util_Rate_Pct": 78.5,
+      "Fuel_Price_Index": 100.5,
+      "EV_Adoption_Index": 62.3
+    },
+    {
+      "Date": "2021-12",
+      "ISM_Manufacturing_PMI": 58.3,
+      "Auto_Production_YoY_Pct": -14.6,
+      "Vehicle_Inventory_Days": 25.1,
+      "Raw_Material_Cost_Index": 149.3,
+      "New_Vehicle_Orders_Index": 109.5,
+      "Industrial_Util_Rate_Pct": 78.9,
+      "Fuel_Price_Index": 100.2,
+      "EV_Adoption_Index": 63.2
+    },
+    {
+      "Date": "2022-01",
+      "ISM_Manufacturing_PMI": 57.9,
+      "Auto_Production_YoY_Pct": -10.6,
+      "Vehicle_Inventory_Days": 27.4,
+      "Raw_Material_Cost_Index": 123.6,
+      "New_Vehicle_Orders_Index": 110.4,
+      "Industrial_Util_Rate_Pct": 79.1,
+      "Fuel_Price_Index": 111.7,
+      "EV_Adoption_Index": 63.7
+    },
+    {
+      "Date": "2022-02",
+      "ISM_Manufacturing_PMI": 57.0,
+      "Auto_Production_YoY_Pct": -8.0,
+      "Vehicle_Inventory_Days": 28.9,
+      "Raw_Material_Cost_Index": 128.5,
+      "New_Vehicle_Orders_Index": 108.5,
+      "Industrial_Util_Rate_Pct": 79.5,
+      "Fuel_Price_Index": 122.3,
+      "EV_Adoption_Index": 64.7
+    },
+    {
+      "Date": "2022-03",
+      "ISM_Manufacturing_PMI": 55.6,
+      "Auto_Production_YoY_Pct": -4.0,
+      "Vehicle_Inventory_Days": 30.0,
+      "Raw_Material_Cost_Index": 131.2,
+      "New_Vehicle_Orders_Index": 106.3,
+      "Industrial_Util_Rate_Pct": 79.0,
+      "Fuel_Price_Index": 131.8,
+      "EV_Adoption_Index": 65.8
+    },
+    {
+      "Date": "2022-04",
+      "ISM_Manufacturing_PMI": 53.4,
+      "Auto_Production_YoY_Pct": 0.0,
+      "Vehicle_Inventory_Days": 29.3,
+      "Raw_Material_Cost_Index": 134.5,
+      "New_Vehicle_Orders_Index": 105.7,
+      "Industrial_Util_Rate_Pct": 79.6,
+      "Fuel_Price_Index": 134.9,
+      "EV_Adoption_Index": 66.3
+    },
+    {
+      "Date": "2022-05",
+      "ISM_Manufacturing_PMI": 53.5,
+      "Auto_Production_YoY_Pct": 1.0,
+      "Vehicle_Inventory_Days": 31.5,
+      "Raw_Material_Cost_Index": 131.3,
+      "New_Vehicle_Orders_Index": 104.8,
+      "Industrial_Util_Rate_Pct": 79.8,
+      "Fuel_Price_Index": 138.3,
+      "EV_Adoption_Index": 67.4
+    },
+    {
+      "Date": "2022-06",
+      "ISM_Manufacturing_PMI": 53.9,
+      "Auto_Production_YoY_Pct": 3.2,
+      "Vehicle_Inventory_Days": 33.9,
+      "Raw_Material_Cost_Index": 127.9,
+      "New_Vehicle_Orders_Index": 102.9,
+      "Industrial_Util_Rate_Pct": 80.0,
+      "Fuel_Price_Index": 142.8,
+      "EV_Adoption_Index": 68.6
+    },
+    {
+      "Date": "2022-06",
+      "ISM_Manufacturing_PMI": 52.7,
+      "Auto_Production_YoY_Pct": 3.2,
+      "Vehicle_Inventory_Days": 33.9,
+      "Raw_Material_Cost_Index": 127.9,
+      "New_Vehicle_Orders_Index": 104.3,
+      "Industrial_Util_Rate_Pct": 80.0,
+      "Fuel_Price_Index": 142.8,
+      "EV_Adoption_Index": 68.6
+    },
+    {
+      "Date": "2022-07",
+      "ISM_Manufacturing_PMI": 52.2,
+      "Auto_Production_YoY_Pct": 3.4,
+      "Vehicle_Inventory_Days": 35.6,
+      "Raw_Material_Cost_Index": 122.9,
+      "New_Vehicle_Orders_Index": 103.8,
+      "Industrial_Util_Rate_Pct": 79.7,
+      "Fuel_Price_Index": 138.0,
+      "EV_Adoption_Index": 69.3
+    },
+    {
+      "Date": "2022-08",
+      "ISM_Manufacturing_PMI": 51.5,
+      "Auto_Production_YoY_Pct": 7.7,
+      "Vehicle_Inventory_Days": 35.5,
+      "Raw_Material_Cost_Index": 120.9,
+      "New_Vehicle_Orders_Index": 101.5,
+      "Industrial_Util_Rate_Pct": 79.0,
+      "Fuel_Price_Index": 129.7,
+      "EV_Adoption_Index": 70.2
+    },
+    {
+      "Date": "2022-09",
+      "ISM_Manufacturing_PMI": 52.4,
+      "Auto_Production_YoY_Pct": 7.0,
+      "Vehicle_Inventory_Days": 38.2,
+      "Raw_Material_Cost_Index": 117.1,
+      "New_Vehicle_Orders_Index": 101.7,
+      "Industrial_Util_Rate_Pct": 79.6,
+      "Fuel_Price_Index": 125.5,
+      "EV_Adoption_Index": 71.1
+    },
+    {
+      "Date": "2022-10",
+      "ISM_Manufacturing_PMI": 51.8,
+      "Auto_Production_YoY_Pct": 6.1,
+      "Vehicle_Inventory_Days": 40.5,
+      "Raw_Material_Cost_Index": 110.9,
+      "New_Vehicle_Orders_Index": 100.3,
+      "Industrial_Util_Rate_Pct": 80.0,
+      "Fuel_Price_Index": 121.6,
+      "EV_Adoption_Index": 72.1
+    },
+    {
+      "Date": "2022-11",
+      "ISM_Manufacturing_PMI": 50.0,
+      "Auto_Production_YoY_Pct": 4.7,
+      "Vehicle_Inventory_Days": 40.4,
+      "Raw_Material_Cost_Index": 110.6,
+      "New_Vehicle_Orders_Index": 100.1,
+      "Industrial_Util_Rate_Pct": 79.0,
+      "Fuel_Price_Index": 116.8,
+      "EV_Adoption_Index": 73.1
+    },
+    {
+      "Date": "2022-12",
+      "ISM_Manufacturing_PMI": 48.8,
+      "Auto_Production_YoY_Pct": 4.5,
+      "Vehicle_Inventory_Days": 41.4,
+      "Raw_Material_Cost_Index": 109.4,
+      "New_Vehicle_Orders_Index": 99.2,
+      "Industrial_Util_Rate_Pct": 78.6,
+      "Fuel_Price_Index": 111.3,
+      "EV_Adoption_Index": 74.4
+    },
+    {
+      "Date": "2023-01",
+      "ISM_Manufacturing_PMI": 48.9,
+      "Auto_Production_YoY_Pct": 5.1,
+      "Vehicle_Inventory_Days": 43.9,
+      "Raw_Material_Cost_Index": 107.9,
+      "New_Vehicle_Orders_Index": 98.9,
+      "Industrial_Util_Rate_Pct": 79.1,
+      "Fuel_Price_Index": 108.4,
+      "EV_Adoption_Index": 75.2
+    },
+    {
+      "Date": "2023-02",
+      "ISM_Manufacturing_PMI": 47.9,
+      "Auto_Production_YoY_Pct": 6.4,
+      "Vehicle_Inventory_Days": 45.3,
+      "Raw_Material_Cost_Index": 109.4,
+      "New_Vehicle_Orders_Index": 99.7,
+      "Industrial_Util_Rate_Pct": 78.9,
+      "Fuel_Price_Index": 105.8,
+      "EV_Adoption_Index": 76.3
+    },
+    {
+      "Date": "2023-03",
+      "ISM_Manufacturing_PMI": 47.7,
+      "Auto_Production_YoY_Pct": 8.7,
+      "Vehicle_Inventory_Days": 48.0,
+      "Raw_Material_Cost_Index": 106.7,
+      "New_Vehicle_Orders_Index": 101.6,
+      "Industrial_Util_Rate_Pct": 78.8,
+      "Fuel_Price_Index": 104.0,
+      "EV_Adoption_Index": 77.1
+    },
+    {
+      "Date": "2023-04",
+      "ISM_Manufacturing_PMI": 47.2,
+      "Auto_Production_YoY_Pct": 8.8,
+      "Vehicle_Inventory_Days": 49.8,
+      "Raw_Material_Cost_Index": 105.8,
+      "New_Vehicle_Orders_Index": 101.8,
+      "Industrial_Util_Rate_Pct": 78.9,
+      "Fuel_Price_Index": 104.9,
+      "EV_Adoption_Index": 77.8
+    },
+    {
+      "Date": "2023-05",
+      "ISM_Manufacturing_PMI": 47.9,
+      "Auto_Production_YoY_Pct": 7.9,
+      "Vehicle_Inventory_Days": 48.3,
+      "Raw_Material_Cost_Index": 105.6,
+      "New_Vehicle_Orders_Index": 102.1,
+      "Industrial_Util_Rate_Pct": 78.2,
+      "Fuel_Price_Index": 101.0,
+      "EV_Adoption_Index": 78.4
+    },
+    {
+      "Date": "2023-06",
+      "ISM_Manufacturing_PMI": 46.1,
+      "Auto_Production_YoY_Pct": 10.5,
+      "Vehicle_Inventory_Days": 47.8,
+      "Raw_Material_Cost_Index": 105.3,
+      "New_Vehicle_Orders_Index": 99.6,
+      "Industrial_Util_Rate_Pct": 78.0,
+      "Fuel_Price_Index": 100.2,
+      "EV_Adoption_Index": 79.5
+    },
+    {
+      "Date": "2023-07",
+      "ISM_Manufacturing_PMI": 47.1,
+      "Auto_Production_YoY_Pct": 6.2,
+      "Vehicle_Inventory_Days": 48.3,
+      "Raw_Material_Cost_Index": 103.1,
+      "New_Vehicle_Orders_Index": 99.9,
+      "Industrial_Util_Rate_Pct": 77.7,
+      "Fuel_Price_Index": 101.1,
+      "EV_Adoption_Index": 80.4
+    },
+    {
+      "Date": "2023-08",
+      "ISM_Manufacturing_PMI": 47.2,
+      "Auto_Production_YoY_Pct": 4.1,
+      "Vehicle_Inventory_Days": 51.4,
+      "Raw_Material_Cost_Index": 103.7,
+      "New_Vehicle_Orders_Index": 100.0,
+      "Industrial_Util_Rate_Pct": 77.7,
+      "Fuel_Price_Index": 101.5,
+      "EV_Adoption_Index": 81.0
+    },
+    {
+      "Date": "2023-09",
+      "ISM_Manufacturing_PMI": 48.3,
+      "Auto_Production_YoY_Pct": 4.9,
+      "Vehicle_Inventory_Days": 53.4,
+      "Raw_Material_Cost_Index": 103.0,
+      "New_Vehicle_Orders_Index": 100.1,
+      "Industrial_Util_Rate_Pct": 77.4,
+      "Fuel_Price_Index": 102.2,
+      "EV_Adoption_Index": 81.6
+    },
+    {
+      "Date": "2023-10",
+      "ISM_Manufacturing_PMI": 49.4,
+      "Auto_Production_YoY_Pct": 4.7,
+      "Vehicle_Inventory_Days": 55.6,
+      "Raw_Material_Cost_Index": 102.3,
+      "New_Vehicle_Orders_Index": 100.0,
+      "Industrial_Util_Rate_Pct": 77.5,
+      "Fuel_Price_Index": 100.7,
+      "EV_Adoption_Index": 82.8
+    },
+    {
+      "Date": "2023-11",
+      "ISM_Manufacturing_PMI": 49.9,
+      "Auto_Production_YoY_Pct": 4.5,
+      "Vehicle_Inventory_Days": 55.9,
+      "Raw_Material_Cost_Index": 99.7,
+      "New_Vehicle_Orders_Index": 100.7,
+      "Industrial_Util_Rate_Pct": 77.5,
+      "Fuel_Price_Index": 98.5,
+      "EV_Adoption_Index": 83.5
+    },
+    {
+      "Date": "2023-12",
+      "ISM_Manufacturing_PMI": 50.8,
+      "Auto_Production_YoY_Pct": 3.5,
+      "Vehicle_Inventory_Days": 57.5,
+      "Raw_Material_Cost_Index": 99.0,
+      "New_Vehicle_Orders_Index": 101.8,
+      "Industrial_Util_Rate_Pct": 77.3,
+      "Fuel_Price_Index": 97.5,
+      "EV_Adoption_Index": 84.4
+    },
+    {
+      "Date": "2024-01",
+      "ISM_Manufacturing_PMI": 51.9,
+      "Auto_Production_YoY_Pct": 3.1,
+      "Vehicle_Inventory_Days": 58.9,
+      "Raw_Material_Cost_Index": 100.0,
+      "New_Vehicle_Orders_Index": 102.3,
+      "Industrial_Util_Rate_Pct": 77.4,
+      "Fuel_Price_Index": 97.0,
+      "EV_Adoption_Index": 85.0
+    },
+    {
+      "Date": "2024-02",
+      "ISM_Manufacturing_PMI": 52.4,
+      "Auto_Production_YoY_Pct": 3.6,
+      "Vehicle_Inventory_Days": 61.1,
+      "Raw_Material_Cost_Index": 103.0,
+      "New_Vehicle_Orders_Index": 103.5,
+      "Industrial_Util_Rate_Pct": 78.4,
+      "Fuel_Price_Index": 100.3,
+      "EV_Adoption_Index": 86.2
+    },
+    {
+      "Date": "2024-03",
+      "ISM_Manufacturing_PMI": 52.8,
+      "Auto_Production_YoY_Pct": 3.5,
+      "Vehicle_Inventory_Days": 62.9,
+      "Raw_Material_Cost_Index": 104.4,
+      "New_Vehicle_Orders_Index": 106.3,
+      "Industrial_Util_Rate_Pct": 79.2,
+      "Fuel_Price_Index": 103.6,
+      "EV_Adoption_Index": 86.2
+    },
+    {
+      "Date": "2024-04",
+      "ISM_Manufacturing_PMI": 53.0,
+      "Auto_Production_YoY_Pct": 4.4,
+      "Vehicle_Inventory_Days": 63.3,
+      "Raw_Material_Cost_Index": 106.8,
+      "New_Vehicle_Orders_Index": 107.2,
+      "Industrial_Util_Rate_Pct": 79.7,
+      "Fuel_Price_Index": 106.3,
+      "EV_Adoption_Index": 86.4
+    },
+    {
+      "Date": "2024-05",
+      "ISM_Manufacturing_PMI": 53.7,
+      "Auto_Production_YoY_Pct": 4.2,
+      "Vehicle_Inventory_Days": 63.8,
+      "Raw_Material_Cost_Index": 107.6,
+      "New_Vehicle_Orders_Index": 108.1,
+      "Industrial_Util_Rate_Pct": 79.5,
+      "Fuel_Price_Index": 106.1,
+      "EV_Adoption_Index": 86.2
+    },
+    {
+      "Date": "2024-06",
+      "ISM_Manufacturing_PMI": 53.5,
+      "Auto_Production_YoY_Pct": 4.2,
+      "Vehicle_Inventory_Days": 63.6,
+      "Raw_Material_Cost_Index": 106.8,
+      "New_Vehicle_Orders_Index": 109.5,
+      "Industrial_Util_Rate_Pct": 80.2,
+      "Fuel_Price_Index": 105.4,
+      "EV_Adoption_Index": 87.7
+    },
+    {
+      "Date": "2024-07",
+      "ISM_Manufacturing_PMI": 54.2,
+      "Auto_Production_YoY_Pct": 4.4,
+      "Vehicle_Inventory_Days": 62.8,
+      "Raw_Material_Cost_Index": 105.9,
+      "New_Vehicle_Orders_Index": 109.0,
+      "Industrial_Util_Rate_Pct": 80.8,
+      "Fuel_Price_Index": 103.2,
+      "EV_Adoption_Index": 89.0
+    },
+    {
+      "Date": "2024-08",
+      "ISM_Manufacturing_PMI": 54.1,
+      "Auto_Production_YoY_Pct": 4.0,
+      "Vehicle_Inventory_Days": 61.1,
+      "Raw_Material_Cost_Index": 105.3,
+      "New_Vehicle_Orders_Index": 108.2,
+      "Industrial_Util_Rate_Pct": 80.5,
+      "Fuel_Price_Index": 97.9,
+      "EV_Adoption_Index": 90.3
+    },
+    {
+      "Date": "2024-09",
+      "ISM_Manufacturing_PMI": 54.2,
+      "Auto_Production_YoY_Pct": 3.5,
+      "Vehicle_Inventory_Days": 59.2,
+      "Raw_Material_Cost_Index": 103.8,
+      "New_Vehicle_Orders_Index": 107.6,
+      "Industrial_Util_Rate_Pct": 80.9,
+      "Fuel_Price_Index": 95.3,
+      "EV_Adoption_Index": 91.0
+    },
+    {
+      "Date": "2024-10",
+      "ISM_Manufacturing_PMI": 54.0,
+      "Auto_Production_YoY_Pct": 2.9,
+      "Vehicle_Inventory_Days": 56.8,
+      "Raw_Material_Cost_Index": 100.7,
+      "New_Vehicle_Orders_Index": 106.4,
+      "Industrial_Util_Rate_Pct": 80.5,
+      "Fuel_Price_Index": 92.2,
+      "EV_Adoption_Index": 91.7
+    },
+    {
+      "Date": "2024-11",
+      "ISM_Manufacturing_PMI": 54.2,
+      "Auto_Production_YoY_Pct": 2.7,
+      "Vehicle_Inventory_Days": 54.1,
+      "Raw_Material_Cost_Index": 98.8,
+      "New_Vehicle_Orders_Index": 104.4,
+      "Industrial_Util_Rate_Pct": 80.9,
+      "Fuel_Price_Index": 88.2,
+      "EV_Adoption_Index": 92.0
+    },
+    {
+      "Date": "2024-12",
+      "ISM_Manufacturing_PMI": 53.3,
+      "Auto_Production_YoY_Pct": 2.9,
+      "Vehicle_Inventory_Days": 52.7,
+      "Raw_Material_Cost_Index": 96.3,
+      "New_Vehicle_Orders_Index": 102.9,
+      "Industrial_Util_Rate_Pct": 80.6,
+      "Fuel_Price_Index": 85.9,
+      "EV_Adoption_Index": 92.3
+    },
+    {
+      "Date": "2025-01",
+      "ISM_Manufacturing_PMI": 52.8,
+      "Auto_Production_YoY_Pct": 2.4,
+      "Vehicle_Inventory_Days": 51.7,
+      "Raw_Material_Cost_Index": 94.4,
+      "New_Vehicle_Orders_Index": 101.3,
+      "Industrial_Util_Rate_Pct": 79.8,
+      "Fuel_Price_Index": 85.7,
+      "EV_Adoption_Index": 91.9
+    },
+    {
+      "Date": "2025-02",
+      "ISM_Manufacturing_PMI": 52.2,
+      "Auto_Production_YoY_Pct": 1.6,
+      "Vehicle_Inventory_Days": 51.8,
+      "Raw_Material_Cost_Index": 93.0,
+      "New_Vehicle_Orders_Index": 100.4,
+      "Industrial_Util_Rate_Pct": 79.5,
+      "Fuel_Price_Index": 86.2,
+      "EV_Adoption_Index": 91.6
+    },
+    {
+      "Date": "2025-03",
+      "ISM_Manufacturing_PMI": 51.9,
+      "Auto_Production_YoY_Pct": 1.3,
+      "Vehicle_Inventory_Days": 51.8,
+      "Raw_Material_Cost_Index": 91.0,
+      "New_Vehicle_Orders_Index": 98.4,
+      "Industrial_Util_Rate_Pct": 78.8,
+      "Fuel_Price_Index": 88.1,
+      "EV_Adoption_Index": 91.3
+    },
+    {
+      "Date": "2025-04",
+      "ISM_Manufacturing_PMI": 51.1,
+      "Auto_Production_YoY_Pct": 0.7,
+      "Vehicle_Inventory_Days": 52.2,
+      "Raw_Material_Cost_Index": 90.9,
+      "New_Vehicle_Orders_Index": 97.2,
+      "Industrial_Util_Rate_Pct": 78.0,
+      "Fuel_Price_Index": 89.6,
+      "EV_Adoption_Index": 90.8
+    },
+    {
+      "Date": "2025-05",
+      "ISM_Manufacturing_PMI": 50.5,
+      "Auto_Production_YoY_Pct": 0.4,
+      "Vehicle_Inventory_Days": 53.3,
+      "Raw_Material_Cost_Index": 90.8,
+      "New_Vehicle_Orders_Index": 97.5,
+      "Industrial_Util_Rate_Pct": 77.3,
+      "Fuel_Price_Index": 94.1,
+      "EV_Adoption_Index": 91.0
+    },
+    {
+      "Date": "2025-06",
+      "ISM_Manufacturing_PMI": 49.7,
+      "Auto_Production_YoY_Pct": 0.6,
+      "Vehicle_Inventory_Days": 54.2,
+      "Raw_Material_Cost_Index": 93.2,
+      "New_Vehicle_Orders_Index": 98.7,
+      "Industrial_Util_Rate_Pct": 76.6,
+      "Fuel_Price_Index": 98.1,
+      "EV_Adoption_Index": 90.6
+    },
+    {
+      "Date": "2025-07",
+      "ISM_Manufacturing_PMI": 49.2,
+      "Auto_Production_YoY_Pct": 0.3,
+      "Vehicle_Inventory_Days": 56.8,
+      "Raw_Material_Cost_Index": 95.6,
+      "New_Vehicle_Orders_Index": 98.2,
+      "Industrial_Util_Rate_Pct": 76.3,
+      "Fuel_Price_Index": 101.7,
+      "EV_Adoption_Index": 90.3
+    },
+    {
+      "Date": "2025-08",
+      "ISM_Manufacturing_PMI": 48.9,
+      "Auto_Production_YoY_Pct": 0.4,
+      "Vehicle_Inventory_Days": 58.2,
+      "Raw_Material_Cost_Index": 98.0,
+      "New_Vehicle_Orders_Index": 99.4,
+      "Industrial_Util_Rate_Pct": 76.1,
+      "Fuel_Price_Index": 102.0,
+      "EV_Adoption_Index": 90.0
+    },
+    {
+      "Date": "2025-09",
+      "ISM_Manufacturing_PMI": 48.3,
+      "Auto_Production_YoY_Pct": 0.4,
+      "Vehicle_Inventory_Days": 59.4,
+      "Raw_Material_Cost_Index": 99.7,
+      "New_Vehicle_Orders_Index": 99.9,
+      "Industrial_Util_Rate_Pct": 76.0,
+      "Fuel_Price_Index": 104.8,
+      "EV_Adoption_Index": 90.2
+    },
+    {
+      "Date": "2025-10",
+      "ISM_Manufacturing_PMI": 48.4,
+      "Auto_Production_YoY_Pct": 0.6,
+      "Vehicle_Inventory_Days": 60.6,
+      "Raw_Material_Cost_Index": 102.2,
+      "New_Vehicle_Orders_Index": 100.7,
+      "Industrial_Util_Rate_Pct": 76.5,
+      "Fuel_Price_Index": 104.2,
+      "EV_Adoption_Index": 89.8
+    },
+    {
+      "Date": "2025-11",
+      "ISM_Manufacturing_PMI": 48.5,
+      "Auto_Production_YoY_Pct": 1.2,
+      "Vehicle_Inventory_Days": 62.0,
+      "Raw_Material_Cost_Index": 104.6,
+      "New_Vehicle_Orders_Index": 101.6,
+      "Industrial_Util_Rate_Pct": 76.2,
+      "Fuel_Price_Index": 101.6,
+      "EV_Adoption_Index": 89.5
+    },
+    {
+      "Date": "2025-12",
+      "ISM_Manufacturing_PMI": 48.6,
+      "Auto_Production_YoY_Pct": 1.4,
+      "Vehicle_Inventory_Days": 62.0,
+      "Raw_Material_Cost_Index": 105.5,
+      "New_Vehicle_Orders_Index": 102.8,
+      "Industrial_Util_Rate_Pct": 76.3,
+      "Fuel_Price_Index": 100.8,
+      "EV_Adoption_Index": 89.6
+    },
+    {
+      "Date": "2026-01",
+      "ISM_Manufacturing_PMI": 49.0,
+      "Auto_Production_YoY_Pct": 1.8,
+      "Vehicle_Inventory_Days": 60.8,
+      "Raw_Material_Cost_Index": 108.4,
+      "New_Vehicle_Orders_Index": 104.7,
+      "Industrial_Util_Rate_Pct": 77.0,
+      "Fuel_Price_Index": 96.9,
+      "EV_Adoption_Index": 88.9
+    },
+    {
+      "Date": "2026-02",
+      "ISM_Manufacturing_PMI": 49.1,
+      "Auto_Production_YoY_Pct": 2.3,
+      "Vehicle_Inventory_Days": 59.0,
+      "Raw_Material_Cost_Index": 109.2,
+      "New_Vehicle_Orders_Index": 106.2,
+      "Industrial_Util_Rate_Pct": 77.2,
+      "Fuel_Price_Index": 91.4,
+      "EV_Adoption_Index": 88.7
+    },
+    {
+      "Date": "2026-03",
+      "ISM_Manufacturing_PMI": 49.4,
+      "Auto_Production_YoY_Pct": 2.6,
+      "Vehicle_Inventory_Days": 57.5,
+      "Raw_Material_Cost_Index": 110.2,
+      "New_Vehicle_Orders_Index": 107.1,
+      "Industrial_Util_Rate_Pct": 78.4,
+      "Fuel_Price_Index": 87.7,
+      "EV_Adoption_Index": 89.0
+    },
+    {
+      "Date": "2026-04",
+      "ISM_Manufacturing_PMI": 49.6,
+      "Auto_Production_YoY_Pct": 2.6,
+      "Vehicle_Inventory_Days": 55.3,
+      "Raw_Material_Cost_Index": 108.2,
+      "New_Vehicle_Orders_Index": 107.3,
+      "Industrial_Util_Rate_Pct": 79.4,
+      "Fuel_Price_Index": 82.8,
+      "EV_Adoption_Index": 89.7
+    },
+    {
+      "Date": "2026-05",
+      "ISM_Manufacturing_PMI": 50.1,
+      "Auto_Production_YoY_Pct": 2.6,
+      "Vehicle_Inventory_Days": 52.8,
+      "Raw_Material_Cost_Index": 107.8,
+      "New_Vehicle_Orders_Index": 107.3,
+      "Industrial_Util_Rate_Pct": 80.1,
+      "Fuel_Price_Index": 83.3,
+      "EV_Adoption_Index": 90.0
+    },
+    {
+      "Date": "2026-06",
+      "ISM_Manufacturing_PMI": 50.8,
+      "Auto_Production_YoY_Pct": 2.7,
+      "Vehicle_Inventory_Days": 50.8,
+      "Raw_Material_Cost_Index": 104.5,
+      "New_Vehicle_Orders_Index": 106.9,
+      "Industrial_Util_Rate_Pct": 81.1,
+      "Fuel_Price_Index": 83.6,
+      "EV_Adoption_Index": 90.2
+    },
+    {
+      "Date": "2026-07",
+      "ISM_Manufacturing_PMI": 51.2,
+      "Auto_Production_YoY_Pct": 2.7,
+      "Vehicle_Inventory_Days": 49.8,
+      "Raw_Material_Cost_Index": 101.5,
+      "New_Vehicle_Orders_Index": 106.6,
+      "Industrial_Util_Rate_Pct": 81.6,
+      "Fuel_Price_Index": 84.9,
+      "EV_Adoption_Index": 91.2
+    },
+    {
+      "Date": "2026-08",
+      "ISM_Manufacturing_PMI": 51.7,
+      "Auto_Production_YoY_Pct": 3.4,
+      "Vehicle_Inventory_Days": 50.0,
+      "Raw_Material_Cost_Index": 99.5,
+      "New_Vehicle_Orders_Index": 105.2,
+      "Industrial_Util_Rate_Pct": 81.9,
+      "Fuel_Price_Index": 89.4,
+      "EV_Adoption_Index": 91.7
+    },
+    {
+      "Date": "2026-09",
+      "ISM_Manufacturing_PMI": 52.1,
+      "Auto_Production_YoY_Pct": 2.4,
+      "Vehicle_Inventory_Days": 49.4,
+      "Raw_Material_Cost_Index": 97.4,
+      "New_Vehicle_Orders_Index": 103.9,
+      "Industrial_Util_Rate_Pct": 82.7,
+      "Fuel_Price_Index": 91.3,
+      "EV_Adoption_Index": 92.3
+    },
+    {
+      "Date": "2026-10",
+      "ISM_Manufacturing_PMI": 52.4,
+      "Auto_Production_YoY_Pct": 2.2,
+      "Vehicle_Inventory_Days": 49.7,
+      "Raw_Material_Cost_Index": 93.8,
+      "New_Vehicle_Orders_Index": 102.5,
+      "Industrial_Util_Rate_Pct": 83.4,
+      "Fuel_Price_Index": 95.8,
+      "EV_Adoption_Index": 93.1
+    },
+    {
+      "Date": "2026-11",
+      "ISM_Manufacturing_PMI": 52.6,
+      "Auto_Production_YoY_Pct": 1.9,
+      "Vehicle_Inventory_Days": 50.6,
+      "Raw_Material_Cost_Index": 91.8,
+      "New_Vehicle_Orders_Index": 101.1,
+      "Industrial_Util_Rate_Pct": 83.8,
+      "Fuel_Price_Index": 96.5,
+      "EV_Adoption_Index": 93.8
+    },
+    {
+      "Date": "2026-12",
+      "ISM_Manufacturing_PMI": 53.0,
+      "Auto_Production_YoY_Pct": 1.8,
+      "Vehicle_Inventory_Days": 51.1,
+      "Raw_Material_Cost_Index": 92.1,
+      "New_Vehicle_Orders_Index": 100.0,
+      "Industrial_Util_Rate_Pct": 83.8,
+      "Fuel_Price_Index": 97.9,
+      "EV_Adoption_Index": 94.3
+    },
+    {
+      "Date": "2027-01",
+      "ISM_Manufacturing_PMI": 53.1,
+      "Auto_Production_YoY_Pct": 1.8,
+      "Vehicle_Inventory_Days": 51.6,
+      "Raw_Material_Cost_Index": 92.2,
+      "New_Vehicle_Orders_Index": 99.4,
+      "Industrial_Util_Rate_Pct": 83.3,
+      "Fuel_Price_Index": 98.6,
+      "EV_Adoption_Index": 94.6
+    },
+    {
+      "Date": "2027-02",
+      "ISM_Manufacturing_PMI": 53.0,
+      "Auto_Production_YoY_Pct": 1.8,
+      "Vehicle_Inventory_Days": 52.3,
+      "Raw_Material_Cost_Index": 92.9,
+      "New_Vehicle_Orders_Index": 99.4,
+      "Industrial_Util_Rate_Pct": 82.6,
+      "Fuel_Price_Index": 98.7,
+      "EV_Adoption_Index": 94.6
+    },
+    {
+      "Date": "2027-03",
+      "ISM_Manufacturing_PMI": 52.6,
+      "Auto_Production_YoY_Pct": 1.7,
+      "Vehicle_Inventory_Days": 52.1,
+      "Raw_Material_Cost_Index": 92.9,
+      "New_Vehicle_Orders_Index": 98.8,
+      "Industrial_Util_Rate_Pct": 82.0,
+      "Fuel_Price_Index": 97.2,
+      "EV_Adoption_Index": 94.4
+    },
+    {
+      "Date": "2027-04",
+      "ISM_Manufacturing_PMI": 52.4,
+      "Auto_Production_YoY_Pct": 1.7,
+      "Vehicle_Inventory_Days": 50.9,
+      "Raw_Material_Cost_Index": 93.0,
+      "New_Vehicle_Orders_Index": 98.8,
+      "Industrial_Util_Rate_Pct": 81.5,
+      "Fuel_Price_Index": 94.7,
+      "EV_Adoption_Index": 94.0
+    },
+    {
+      "Date": "2027-05",
+      "ISM_Manufacturing_PMI": 52.0,
+      "Auto_Production_YoY_Pct": 1.6,
+      "Vehicle_Inventory_Days": 51.2,
+      "Raw_Material_Cost_Index": 92.9,
+      "New_Vehicle_Orders_Index": 99.1,
+      "Industrial_Util_Rate_Pct": 81.3,
+      "Fuel_Price_Index": 92.7,
+      "EV_Adoption_Index": 93.5
+    },
+    {
+      "Date": "2027-06",
+      "ISM_Manufacturing_PMI": 51.8,
+      "Auto_Production_YoY_Pct": 1.6,
+      "Vehicle_Inventory_Days": 51.0,
+      "Raw_Material_Cost_Index": 93.4,
+      "New_Vehicle_Orders_Index": 100.1,
+      "Industrial_Util_Rate_Pct": 80.8,
+      "Fuel_Price_Index": 92.7,
+      "EV_Adoption_Index": 93.0
+    },
+    {
+      "Date": "2027-07",
+      "ISM_Manufacturing_PMI": 51.6,
+      "Auto_Production_YoY_Pct": 1.9,
+      "Vehicle_Inventory_Days": 51.6,
+      "Raw_Material_Cost_Index": 93.3,
+      "New_Vehicle_Orders_Index": 100.9,
+      "Industrial_Util_Rate_Pct": 80.5,
+      "Fuel_Price_Index": 92.6,
+      "EV_Adoption_Index": 92.7
+    },
+    {
+      "Date": "2027-08",
+      "ISM_Manufacturing_PMI": 51.4,
+      "Auto_Production_YoY_Pct": 2.2,
+      "Vehicle_Inventory_Days": 53.0,
+      "Raw_Material_Cost_Index": 93.2,
+      "New_Vehicle_Orders_Index": 101.5,
+      "Industrial_Util_Rate_Pct": 80.2,
+      "Fuel_Price_Index": 92.8,
+      "EV_Adoption_Index": 92.1
+    },
+    {
+      "Date": "2027-09",
+      "ISM_Manufacturing_PMI": 51.3,
+      "Auto_Production_YoY_Pct": 2.4,
+      "Vehicle_Inventory_Days": 54.3,
+      "Raw_Material_Cost_Index": 94.3,
+      "New_Vehicle_Orders_Index": 101.5,
+      "Industrial_Util_Rate_Pct": 79.8,
+      "Fuel_Price_Index": 93.7,
+      "EV_Adoption_Index": 91.3
+    },
+    {
+      "Date": "2027-10",
+      "ISM_Manufacturing_PMI": 51.1,
+      "Auto_Production_YoY_Pct": 2.4,
+      "Vehicle_Inventory_Days": 55.9,
+      "Raw_Material_Cost_Index": 95.9,
+      "New_Vehicle_Orders_Index": 101.4,
+      "Industrial_Util_Rate_Pct": 79.5,
+      "Fuel_Price_Index": 94.1,
+      "EV_Adoption_Index": 91.1
+    },
+    {
+      "Date": "2027-11",
+      "ISM_Manufacturing_PMI": 51.0,
+      "Auto_Production_YoY_Pct": 2.4,
+      "Vehicle_Inventory_Days": 56.9,
+      "Raw_Material_Cost_Index": 96.9,
+      "New_Vehicle_Orders_Index": 101.5,
+      "Industrial_Util_Rate_Pct": 79.1,
+      "Fuel_Price_Index": 94.3,
+      "EV_Adoption_Index": 90.8
+    },
+    {
+      "Date": "2027-12",
+      "ISM_Manufacturing_PMI": 51.1,
+      "Auto_Production_YoY_Pct": 2.5,
+      "Vehicle_Inventory_Days": 57.4,
+      "Raw_Material_Cost_Index": 98.2,
+      "New_Vehicle_Orders_Index": 101.4,
+      "Industrial_Util_Rate_Pct": 79.1,
+      "Fuel_Price_Index": 94.4,
+      "EV_Adoption_Index": 90.7
+    },
+    {
+      "Date": "2028-01",
+      "ISM_Manufacturing_PMI": 51.0,
+      "Auto_Production_YoY_Pct": 2.6,
+      "Vehicle_Inventory_Days": 56.8,
+      "Raw_Material_Cost_Index": 97.6,
+      "New_Vehicle_Orders_Index": 101.4,
+      "Industrial_Util_Rate_Pct": 78.9,
+      "Fuel_Price_Index": 94.7,
+      "EV_Adoption_Index": 91.1
+    },
+    {
+      "Date": "2028-02",
+      "ISM_Manufacturing_PMI": 50.8,
+      "Auto_Production_YoY_Pct": 2.5,
+      "Vehicle_Inventory_Days": 56.6,
+      "Raw_Material_Cost_Index": 97.8,
+      "New_Vehicle_Orders_Index": 101.5,
+      "Industrial_Util_Rate_Pct": 78.8,
+      "Fuel_Price_Index": 95.6,
+      "EV_Adoption_Index": 91.4
+    },
+    {
+      "Date": "2028-03",
+      "ISM_Manufacturing_PMI": 50.6,
+      "Auto_Production_YoY_Pct": 2.5,
+      "Vehicle_Inventory_Days": 56.4,
+      "Raw_Material_Cost_Index": 97.3,
+      "New_Vehicle_Orders_Index": 101.8,
+      "Industrial_Util_Rate_Pct": 78.6,
+      "Fuel_Price_Index": 97.1,
+      "EV_Adoption_Index": 91.5
+    },
+    {
+      "Date": "2028-04",
+      "ISM_Manufacturing_PMI": 50.6,
+      "Auto_Production_YoY_Pct": 2.3,
+      "Vehicle_Inventory_Days": 56.3,
+      "Raw_Material_Cost_Index": 95.9,
+      "New_Vehicle_Orders_Index": 101.5,
+      "Industrial_Util_Rate_Pct": 78.6,
+      "Fuel_Price_Index": 95.6,
+      "EV_Adoption_Index": 91.6
+    },
+    {
+      "Date": "2028-05",
+      "ISM_Manufacturing_PMI": 50.3,
+      "Auto_Production_YoY_Pct": 2.4,
+      "Vehicle_Inventory_Days": 55.8,
+      "Raw_Material_Cost_Index": 95.9,
+      "New_Vehicle_Orders_Index": 101.6,
+      "Industrial_Util_Rate_Pct": 78.4,
+      "Fuel_Price_Index": 96.0,
+      "EV_Adoption_Index": 91.9
+    }
+  ]
+}

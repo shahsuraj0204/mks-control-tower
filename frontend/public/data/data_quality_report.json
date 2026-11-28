@@ -1,0 +1,79 @@
+{
+  "raw_train_rows": 248248,
+  "clean_train_rows": 244345,
+  "total_issues_resolved": 32475,
+  "issues": [
+    {
+      "file": "macro_indicators.csv",
+      "issue_type": "Decimal Shift (PMI < 15)",
+      "rows_affected": 1,
+      "action": "Multiplied by 10 to restore 0-100 PMI scale"
+    },
+    {
+      "file": "macro_indicators.csv",
+      "issue_type": "Percent/Decimal Unit Mismatch",
+      "rows_affected": 12,
+      "action": "Scaled fractional Auto_Production_YoY_Pct by 100"
+    },
+    {
+      "file": "macro_indicators.csv",
+      "issue_type": "Missing Indicator Values",
+      "rows_affected": 5,
+      "action": "Linearly interpolated along monthly timeline"
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Duplicate Record_ID",
+      "rows_affected": 3682,
+      "action": "Kept row with latest Load_Timestamp"
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Non-Standard Date Format",
+      "rows_affected": 9821,
+      "action": "Normalized to YYYY-MM and aligned Year/Month"
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Inconsistent / Missing Region Labels",
+      "rows_affected": 7796,
+      "action": "Canonicalized 6 regions; imputed missing via SKU+Customer mode"
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Inconsistent Sales_Channel Labels",
+      "rows_affected": 3683,
+      "action": "Canonicalized to Direct OEM, Tier-1 Distributor, Aftermarket, Export"
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Missing Product_Family / SKU_Description",
+      "rows_affected": 2210,
+      "action": "Backfilled deterministically from sku_master.csv via SKU_ID"
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Negative Units / Revenue (Sign Flip)",
+      "rows_affected": 491,
+      "action": "Restored absolute positive magnitudes"
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Currency / Unit Price Outliers",
+      "rows_affected": 977,
+      "action": "Replaced extreme price ratios with SKU-Year median USD price"
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Missing Units_Sold",
+      "rows_affected": 3588,
+      "action": "Reconciled from Revenue_USD / clean Unit_Price_USD (remaining -> 0)"
+    },
+    {
+      "file": "train.csv",
+      "issue_type": "Duplicate Date-SKU-Region Keys",
+      "rows_affected": 209,
+      "action": "Kept latest Load_Timestamp per Date-SKU-Region"
+    }
+  ]
+}

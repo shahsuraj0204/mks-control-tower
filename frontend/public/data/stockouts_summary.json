@@ -1,0 +1,74 @@
+{
+  "total_events": 5830,
+  "total_requested": 235319,
+  "total_shipped": 140554,
+  "total_backordered": 16886,
+  "total_lost": 81827,
+  "avg_fill_rate": 61.7,
+  "by_reason": [
+    {
+      "Reason": "Semiconductor allocation",
+      "Lost_Units": 55137
+    },
+    {
+      "Reason": "Logistics delay",
+      "Lost_Units": 7095
+    },
+    {
+      "Reason": "Capacity constraint",
+      "Lost_Units": 6588
+    },
+    {
+      "Reason": "Supplier quality hold",
+      "Lost_Units": 6528
+    },
+    {
+      "Reason": "Tooling breakdown",
+      "Lost_Units": 6479
+    }
+  ],
+  "by_family": [
+    {
+      "Product_Family": "Brake & Safety Systems",
+      "Requested_Units": 12616,
+      "Shipped_Units": 5448,
+      "Lost_Units": 4758
+    },
+    {
+      "Product_Family": "Chassis & Structural",
+      "Requested_Units": 9308,
+      "Shipped_Units": 4244,
+      "Lost_Units": 3405
+    },
+    {
+      "Product_Family": "Electrical Assemblies",
+      "Requested_Units": 168750,
+      "Shipped_Units": 110439,
+      "Lost_Units": 57284
+    },
+    {
+      "Product_Family": "Hydraulic Systems",
+      "Requested_Units": 8544,
+      "Shipped_Units": 4064,
+      "Lost_Units": 3113
+    },
+    {
+      "Product_Family": "Powertrain Components",
+      "Requested_Units": 9206,
+      "Shipped_Units": 4176,
+      "Lost_Units": 3440
+    },
+    {
+      "Product_Family": "Precision Machined Parts",
+      "Requested_Units": 11823,
+      "Shipped_Units": 5121,
+      "Lost_Units": 4436
+    },
+    {
+      "Product_Family": "Thermal Management",
+      "Requested_Units": 15072,
+      "Shipped_Units": 7062,
+      "Lost_Units": 5391
+    }
+  ]
+}
